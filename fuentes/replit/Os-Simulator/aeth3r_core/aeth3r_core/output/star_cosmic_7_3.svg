@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" xmlns="http://www.w3.org/2000/svg" style="background:#050505">
+  <!-- ÆTH3R v5.3 - Star Polygon {n/k} -->
+  <!-- Unidad, Simetría, Coherencia -->
+  
+  <!-- Fondo radial -->
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#101020"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+  </defs>
+  <circle cx="300" cy="300" r="280" fill="url(#bg)" stroke="#222" stroke-width="1"/>
+  
+  <!-- Polígono Estelar {n/k} -->
+  <path d="M 300.0,50.0 L 408.5,525.2 L 104.5,144.1 L 543.7,355.6 L 56.3,355.6 L 495.5,144.1 L 191.5,525.2 L 300.0,50.0 Z" 
+        stroke="#00F0FF" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.9">
+    <animate attributeName="stroke-dashoffset" 
+             from="0" to="1000" 
+             dur="20s" 
+             repeatCount="indefinite"/>
+  </path>
+  
+  <!-- Vértices -->
+  <circle cx="300.0" cy="50.0" r="4" fill="#00F0FF" opacity="0.7"/><circle cx="495.5" cy="144.1" r="4" fill="#00F0FF" opacity="0.7"/><circle cx="543.7" cy="355.6" r="4" fill="#00F0FF" opacity="0.7"/><circle cx="408.5" cy="525.2" r="4" fill="#00F0FF" opacity="0.7"/><circle cx="191.5" cy="525.2" r="4" fill="#00F0FF" opacity="0.7"/><circle cx="56.3" cy="355.6" r="4" fill="#00F0FF" opacity="0.7"/><circle cx="104.5" cy="144.1" r="4" fill="#00F0FF" opacity="0.7"/>
+  
+  <!-- Información -->
+  <text x="300" y="560" fill="#666" font-family="monospace" font-size="14" text-anchor="middle">
+    MOD:7 / k:3 | dir:V | primes:[7]
+  </text>
+  <text x="300" y="580" fill="#444" font-family="monospace" font-size="12" text-anchor="middle">
+    ClavEskl4 v5.3 | Estado: ALIVE
+  </text>
+  
+  <!-- Centro sagrado -->
+  <circle cx="300" cy="300" r="3" fill="#00F0FF"/>
+</svg>

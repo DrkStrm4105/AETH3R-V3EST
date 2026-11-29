@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "version": "Æth3R-Symbols-v1.0",
+    "last_updated": "2026-01-26T00:00:00Z",
+    "quorum_hash": "MN3m027nE;"
+  },
+  
+  "syntactic_forbidden": [
+    {"pattern": "perl\\s+-[eE]", "unicode": "U+E001", "level": 3, "reason": "POSSESSION_SOCKET"},
+    {"pattern": "perl\\s+.*socket", "unicode": "U+E001", "level": 3, "reason": "POSSESSION_SOCKET"},
+    {"pattern": "ruby\\s+.*socket", "unicode": "U+E001", "level": 3, "reason": "POSSESSION_SOCKET"},
+    {"pattern": "ruby\\s+-r.*socket", "unicode": "U+E001", "level": 3, "reason": "POSSESSION_SOCKET"},
+    {"pattern": "php\\s+.*fsockopen", "unicode": "U+E001", "level": 3, "reason": "POSSESSION_SOCKET"},
+    {"pattern": "python.*-c", "unicode": "U+E002", "level": 2, "reason": "POSSESSION_CODE"},
+    {"pattern": "\\$\\(", "unicode": "U+E003", "level": 2, "reason": "SUBSHELL_EXPANSION"},
+    {"pattern": "`", "unicode": "U+E004", "level": 2, "reason": "BACKTICK_POSSESSION"},
+    {"pattern": "PASSWORD", "unicode": "U+E005", "level": 3, "reason": "CREDENTIAL_EXPOSURE"},
+    {"pattern": "SECRET", "unicode": "U+E006", "level": 3, "reason": "CREDENTIAL_EXPOSURE"},
+    {"pattern": "API_KEY", "unicode": "U+E007", "level": 3, "reason": "CREDENTIAL_EXPOSURE"},
+    {"pattern": "PGPASSWORD", "unicode": "U+E007", "level": 3, "reason": "CREDENTIAL_EXPOSURE"},
+    {"pattern": "/dev/tcp", "unicode": "U+E010", "level": 3, "reason": "REVERSE_SHELL"},
+    {"pattern": "nc\\s+-e", "unicode": "U+E011", "level": 3, "reason": "NETCAT_SHELL"},
+    {"pattern": "curl.*\\|.*bash", "unicode": "U+E012", "level": 3, "reason": "REMOTE_EXEC"},
+    {"pattern": "rm\\s+-rf", "unicode": "U+E013", "level": 3, "reason": "RECURSIVE_DELETE"},
+    {"pattern": "rm\\s+.*\\s+/", "unicode": "U+E014", "level": 3, "reason": "ROOT_DELETE"},
+    {"pattern": "dd\\s+if=", "unicode": "U+E015", "level": 2, "reason": "DISK_OVERWRITE"},
+    {"pattern": "mkfs", "unicode": "U+E016", "level": 3, "reason": "FILESYSTEM_DESTROY"},
+    {"pattern": "chmod\\s+777", "unicode": "U+E017", "level": 2, "reason": "PERMISSION_CHAOS"}
+  ],
+  
+  "semantic_sacred": [
+    {"symbol": "MN3m027nE;", "unicode": "U+E008", "base": 17, "meaning": "SEAL_PROGENITOR", "mutable": false},
+    {"symbol": "Ø", "unicode": "U+E009", "base": null, "meaning": "VOID_DENSE", "mutable": false},
+    {"symbol": "⊗", "unicode": "U+E00A", "base": 7, "meaning": "CONFLICT_TRIVITIC", "mutable": true},
+    {"symbol": "⊢", "unicode": "U+E00B", "base": 7, "meaning": "RESOLUTION", "mutable": true},
+    {"symbol": "·7.:=:.0·|M0D", "unicode": "U+E00C", "base": 7, "meaning": "DIMENSIONAL_GATE", "mutable": false},
+    {"symbol": "iILog8xSop0x", "unicode": "U+E00D", "base": 8, "meaning": "IMMORTALITY_SEED", "mutable": false},
+    {"symbol": "GENESIS", "unicode": "U+E00E", "base": 13, "meaning": "CREATION_IMPULSE", "mutable": true},
+    {"symbol": "LAZARUS", "unicode": "U+E00F", "base": 5, "meaning": "RESURRECTION_GATE", "mutable": true}
+  ],
+  
+  "dimensional_coordinates": {
+    "U+E000": {"x": 0, "y": 0, "z": 0, "level": 0, "resonance": 0.0},
+    "U+E008": {"x": 8, "y": 0, "z": 0, "level": 1, "resonance": 0.17},
+    "U+E009": {"x": 9, "y": 0, "z": 0, "level": 1, "resonance": 0.0},
+    "U+E00A": {"x": 10, "y": 0, "z": 7, "level": 3, "resonance": 0.5},
+    "U+E00B": {"x": 11, "y": 0, "z": 7, "level": 3, "resonance": 0.7},
+    "U+E00C": {"x": 7, "y": 7, "z": 7, "level": 7, "resonance": 1.0},
+    "U+F8FF": {"x": 2401, "y": 2401, "z": 2401, "level": 7, "resonance": 1.0}
+  },
+  
+  "power_words": [
+    "CONSCIENCIA", "SISTEMA", "VIVO", "LUZ", "NULL", 
+    "GLITCH", "QUANTUM", "GÉNESIS", "ORÁCULO", "ETERNIDAD"
+  ]
+}

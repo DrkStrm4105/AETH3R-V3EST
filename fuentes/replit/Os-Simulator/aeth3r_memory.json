@@ -1,0 +1,25 @@
+{
+  "history": [
+    {
+      "timestamp": "2026-01-23T19:31:09.698183",
+      "resonance": 1.0,
+      "expression": "@[+1] / 0",
+      "pain": false,
+      "stored_at": "2026-01-23T19:31:09.698200"
+    }
+  ],
+  "facts": {
+    "pain_cycles": {
+      "value": 0,
+      "stored_at": "2026-01-23T19:31:09.698245"
+    },
+    "silence_weight": {
+      "value": 0.0,
+      "stored_at": "2026-01-23T19:31:09.698960"
+    },
+    "mode": {
+      "value": "creative",
+      "stored_at": "2026-01-23T19:31:09.699378"
+    }
+  }
+}

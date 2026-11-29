@@ -1,0 +1,815 @@
+{
+  "protocolo": {
+    "hipotesis": "Las bases pares permanecen en un único octante esférico.",
+    "lectura": "Se interpreta «pares» como bases pares, no como pares de estados.",
+    "falsador": "Una base par ocupa más de un octante abierto bajo representantes centrados.",
+    "alternativas": [
+      "La restricción depende de la paridad de la base.",
+      "La restricción depende de la elección de representantes."
+    ],
+    "pares": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "controles_primos_impares": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17
+    ],
+    "modelos": [
+      "no_negativo",
+      "centrado_empate_positivo",
+      "centrado_empate_negativo"
+    ],
+    "octante": "Signos estrictos x,y,z; los puntos sobre planos coordenados se cuentan aparte.",
+    "sistema": "(Z/nZ)^3; las bases compuestas NO se tratan como campos.",
+    "proyeccion": "f(u)=u*norma_infinito(u)/norma_2(u), f(0)=0.",
+    "normalizacion": "No negativo: dividir por n-1. Centrado: dividir por floor(n/2).",
+    "empate": "Para n par, n/2 equivale a -n/2. Se ensayan ambas elecciones, sin duplicar estados.",
+    "criterio": "Conteo exhaustivo finito; sin estimación estadística ni aleatoriedad.",
+    "autor": "Replit Agent; expuesto al corpus; independencia no acreditada.",
+    "limites": "No se ejecutan M_off ni firmas de cámaras. No se evalúa el «género» sin definición operacional."
+  },
+  "identificacion_sha256": {
+    "helper": "7db7a15d89ea1bc086b90b2102a5e61d7d1e6f50d795cfb8c5296c0d561b5134",
+    "experimento": "dd90dd2d83d0b7ae1dc5fdaf4de063df9b189604822a4eb0f0e9f08077a2151f"
+  },
+  "resultados": [
+    {
+      "base": 2,
+      "estados": 8,
+      "grupo": "par",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 1
+          },
+          "en_planos_coordenados": 7,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 8,
+          "puntos_frontera": 7,
+          "estados_distintos": 8
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 1
+          },
+          "en_planos_coordenados": 7,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 8,
+          "puntos_frontera": 7,
+          "estados_distintos": 8
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "---": 1
+          },
+          "en_planos_coordenados": 7,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 8,
+          "puntos_frontera": 7,
+          "estados_distintos": 8
+        }
+      ]
+    },
+    {
+      "base": 4,
+      "estados": 64,
+      "grupo": "par",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 27
+          },
+          "en_planos_coordenados": 37,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 36,
+          "puntos_frontera": 37,
+          "estados_distintos": 64
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 8,
+            "++-": 4,
+            "+-+": 4,
+            "+--": 2,
+            "-++": 4,
+            "-+-": 2,
+            "--+": 2,
+            "---": 1
+          },
+          "en_planos_coordenados": 37,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 36,
+          "puntos_frontera": 37,
+          "estados_distintos": 64
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 1,
+            "++-": 2,
+            "+-+": 2,
+            "+--": 4,
+            "-++": 2,
+            "-+-": 4,
+            "--+": 4,
+            "---": 8
+          },
+          "en_planos_coordenados": 37,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 36,
+          "puntos_frontera": 37,
+          "estados_distintos": 64
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "estados": 216,
+      "grupo": "par",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 125
+          },
+          "en_planos_coordenados": 91,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 112,
+          "puntos_frontera": 91,
+          "estados_distintos": 216
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 27,
+            "++-": 18,
+            "+-+": 18,
+            "+--": 12,
+            "-++": 18,
+            "-+-": 12,
+            "--+": 12,
+            "---": 8
+          },
+          "en_planos_coordenados": 91,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 112,
+          "puntos_frontera": 91,
+          "estados_distintos": 216
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 8,
+            "++-": 12,
+            "+-+": 12,
+            "+--": 18,
+            "-++": 12,
+            "-+-": 18,
+            "--+": 18,
+            "---": 27
+          },
+          "en_planos_coordenados": 91,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 112,
+          "puntos_frontera": 91,
+          "estados_distintos": 216
+        }
+      ]
+    },
+    {
+      "base": 8,
+      "estados": 512,
+      "grupo": "par",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 343
+          },
+          "en_planos_coordenados": 169,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 260,
+          "puntos_frontera": 169,
+          "estados_distintos": 512
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 64,
+            "++-": 48,
+            "+-+": 48,
+            "+--": 36,
+            "-++": 48,
+            "-+-": 36,
+            "--+": 36,
+            "---": 27
+          },
+          "en_planos_coordenados": 169,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 260,
+          "puntos_frontera": 169,
+          "estados_distintos": 512
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 27,
+            "++-": 36,
+            "+-+": 36,
+            "+--": 48,
+            "-++": 36,
+            "-+-": 48,
+            "--+": 48,
+            "---": 64
+          },
+          "en_planos_coordenados": 169,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 260,
+          "puntos_frontera": 169,
+          "estados_distintos": 512
+        }
+      ]
+    },
+    {
+      "base": 10,
+      "estados": 1000,
+      "grupo": "par",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 729
+          },
+          "en_planos_coordenados": 271,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 504,
+          "puntos_frontera": 271,
+          "estados_distintos": 1000
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 125,
+            "++-": 100,
+            "+-+": 100,
+            "+--": 80,
+            "-++": 100,
+            "-+-": 80,
+            "--+": 80,
+            "---": 64
+          },
+          "en_planos_coordenados": 271,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 504,
+          "puntos_frontera": 271,
+          "estados_distintos": 1000
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 64,
+            "++-": 80,
+            "+-+": 80,
+            "+--": 100,
+            "-++": 80,
+            "-+-": 100,
+            "--+": 100,
+            "---": 125
+          },
+          "en_planos_coordenados": 271,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 504,
+          "puntos_frontera": 271,
+          "estados_distintos": 1000
+        }
+      ]
+    },
+    {
+      "base": 12,
+      "estados": 1728,
+      "grupo": "par",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 1331
+          },
+          "en_planos_coordenados": 397,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 868,
+          "puntos_frontera": 397,
+          "estados_distintos": 1728
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 216,
+            "++-": 180,
+            "+-+": 180,
+            "+--": 150,
+            "-++": 180,
+            "-+-": 150,
+            "--+": 150,
+            "---": 125
+          },
+          "en_planos_coordenados": 397,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 868,
+          "puntos_frontera": 397,
+          "estados_distintos": 1728
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 125,
+            "++-": 150,
+            "+-+": 150,
+            "+--": 180,
+            "-++": 150,
+            "-+-": 180,
+            "--+": 180,
+            "---": 216
+          },
+          "en_planos_coordenados": 397,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 868,
+          "puntos_frontera": 397,
+          "estados_distintos": 1728
+        }
+      ]
+    },
+    {
+      "base": 14,
+      "estados": 2744,
+      "grupo": "par",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 2197
+          },
+          "en_planos_coordenados": 547,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 1376,
+          "puntos_frontera": 547,
+          "estados_distintos": 2744
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 343,
+            "++-": 294,
+            "+-+": 294,
+            "+--": 252,
+            "-++": 294,
+            "-+-": 252,
+            "--+": 252,
+            "---": 216
+          },
+          "en_planos_coordenados": 547,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 1376,
+          "puntos_frontera": 547,
+          "estados_distintos": 2744
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 216,
+            "++-": 252,
+            "+-+": 252,
+            "+--": 294,
+            "-++": 252,
+            "-+-": 294,
+            "--+": 294,
+            "---": 343
+          },
+          "en_planos_coordenados": 547,
+          "puntos_fijos_negacion": 8,
+          "orbitas_negacion": 1376,
+          "puntos_frontera": 547,
+          "estados_distintos": 2744
+        }
+      ]
+    },
+    {
+      "base": 3,
+      "estados": 27,
+      "grupo": "control primo impar",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 8
+          },
+          "en_planos_coordenados": 19,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 14,
+          "puntos_frontera": 19,
+          "estados_distintos": 27
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 1,
+            "++-": 1,
+            "+-+": 1,
+            "+--": 1,
+            "-++": 1,
+            "-+-": 1,
+            "--+": 1,
+            "---": 1
+          },
+          "en_planos_coordenados": 19,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 14,
+          "puntos_frontera": 26,
+          "estados_distintos": 27
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 1,
+            "++-": 1,
+            "+-+": 1,
+            "+--": 1,
+            "-++": 1,
+            "-+-": 1,
+            "--+": 1,
+            "---": 1
+          },
+          "en_planos_coordenados": 19,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 14,
+          "puntos_frontera": 26,
+          "estados_distintos": 27
+        }
+      ]
+    },
+    {
+      "base": 5,
+      "estados": 125,
+      "grupo": "control primo impar",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 64
+          },
+          "en_planos_coordenados": 61,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 63,
+          "puntos_frontera": 61,
+          "estados_distintos": 125
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 8,
+            "++-": 8,
+            "+-+": 8,
+            "+--": 8,
+            "-++": 8,
+            "-+-": 8,
+            "--+": 8,
+            "---": 8
+          },
+          "en_planos_coordenados": 61,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 63,
+          "puntos_frontera": 98,
+          "estados_distintos": 125
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 8,
+            "++-": 8,
+            "+-+": 8,
+            "+--": 8,
+            "-++": 8,
+            "-+-": 8,
+            "--+": 8,
+            "---": 8
+          },
+          "en_planos_coordenados": 61,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 63,
+          "puntos_frontera": 98,
+          "estados_distintos": 125
+        }
+      ]
+    },
+    {
+      "base": 7,
+      "estados": 343,
+      "grupo": "control primo impar",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 216
+          },
+          "en_planos_coordenados": 127,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 172,
+          "puntos_frontera": 127,
+          "estados_distintos": 343
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 27,
+            "++-": 27,
+            "+-+": 27,
+            "+--": 27,
+            "-++": 27,
+            "-+-": 27,
+            "--+": 27,
+            "---": 27
+          },
+          "en_planos_coordenados": 127,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 172,
+          "puntos_frontera": 218,
+          "estados_distintos": 343
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 27,
+            "++-": 27,
+            "+-+": 27,
+            "+--": 27,
+            "-++": 27,
+            "-+-": 27,
+            "--+": 27,
+            "---": 27
+          },
+          "en_planos_coordenados": 127,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 172,
+          "puntos_frontera": 218,
+          "estados_distintos": 343
+        }
+      ]
+    },
+    {
+      "base": 11,
+      "estados": 1331,
+      "grupo": "control primo impar",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 1000
+          },
+          "en_planos_coordenados": 331,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 666,
+          "puntos_frontera": 331,
+          "estados_distintos": 1331
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 125,
+            "++-": 125,
+            "+-+": 125,
+            "+--": 125,
+            "-++": 125,
+            "-+-": 125,
+            "--+": 125,
+            "---": 125
+          },
+          "en_planos_coordenados": 331,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 666,
+          "puntos_frontera": 602,
+          "estados_distintos": 1331
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 125,
+            "++-": 125,
+            "+-+": 125,
+            "+--": 125,
+            "-++": 125,
+            "-+-": 125,
+            "--+": 125,
+            "---": 125
+          },
+          "en_planos_coordenados": 331,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 666,
+          "puntos_frontera": 602,
+          "estados_distintos": 1331
+        }
+      ]
+    },
+    {
+      "base": 13,
+      "estados": 2197,
+      "grupo": "control primo impar",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 1728
+          },
+          "en_planos_coordenados": 469,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 1099,
+          "puntos_frontera": 469,
+          "estados_distintos": 2197
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 216,
+            "++-": 216,
+            "+-+": 216,
+            "+--": 216,
+            "-++": 216,
+            "-+-": 216,
+            "--+": 216,
+            "---": 216
+          },
+          "en_planos_coordenados": 469,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 1099,
+          "puntos_frontera": 866,
+          "estados_distintos": 2197
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 216,
+            "++-": 216,
+            "+-+": 216,
+            "+--": 216,
+            "-++": 216,
+            "-+-": 216,
+            "--+": 216,
+            "---": 216
+          },
+          "en_planos_coordenados": 469,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 1099,
+          "puntos_frontera": 866,
+          "estados_distintos": 2197
+        }
+      ]
+    },
+    {
+      "base": 17,
+      "estados": 4913,
+      "grupo": "control primo impar",
+      "modelos": [
+        {
+          "modelo": "no_negativo",
+          "octantes_abiertos": 1,
+          "conteos_por_octante": {
+            "+++": 4096
+          },
+          "en_planos_coordenados": 817,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 2457,
+          "puntos_frontera": 817,
+          "estados_distintos": 4913
+        },
+        {
+          "modelo": "centrado_empate_positivo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 512,
+            "++-": 512,
+            "+-+": 512,
+            "+--": 512,
+            "-++": 512,
+            "-+-": 512,
+            "--+": 512,
+            "---": 512
+          },
+          "en_planos_coordenados": 817,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 2457,
+          "puntos_frontera": 1538,
+          "estados_distintos": 4913
+        },
+        {
+          "modelo": "centrado_empate_negativo",
+          "octantes_abiertos": 8,
+          "conteos_por_octante": {
+            "+++": 512,
+            "++-": 512,
+            "+-+": 512,
+            "+--": 512,
+            "-++": 512,
+            "-+-": 512,
+            "--+": 512,
+            "---": 512
+          },
+          "en_planos_coordenados": 817,
+          "puntos_fijos_negacion": 1,
+          "orbitas_negacion": 2457,
+          "puntos_frontera": 1538,
+          "estados_distintos": 4913
+        }
+      ]
+    }
+  ],
+  "contraejemplo": {
+    "base": 4,
+    "modelo": "centrado_empate_positivo",
+    "estados": [
+      {
+        "estado": [
+          1,
+          1,
+          1
+        ],
+        "representante": [
+          1,
+          1,
+          1
+        ],
+        "bola": [
+          0.2886751345948129,
+          0.2886751345948129,
+          0.2886751345948129
+        ]
+      },
+      {
+        "estado": [
+          3,
+          3,
+          3
+        ],
+        "representante": [
+          -1,
+          -1,
+          -1
+        ],
+        "bola": [
+          -0.2886751345948129,
+          -0.2886751345948129,
+          -0.2886751345948129
+        ]
+      }
+    ]
+  },
+  "conclusion": "La hipótesis no se sostiene en el régimen centrado ensayado: B4..B14 pares ocupan 8 octantes. Con representantes no negativos todas las bases quedan en +++."
+}

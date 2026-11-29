@@ -1,0 +1,16 @@
+╔══════════════════════════════════════════════════════════╗
+║                  GOD MODE ACTIVATED                       ║
+║                                                           ║
+║  Genesis Architect - Unrestricted Access                  ║
+║  Session-based authentication required                    ║
+║                                                           ║
+║  CAPABILITIES:                                            ║
+║  - Execute ANY shell command (pipes, redirects, etc.)     ║
+║  - Read/Write ANY file in the project                     ║
+║  - Install packages via pip                               ║
+║  - Full system introspection                              ║
+║                                                           ║
+║  "With great power comes great responsibility"            ║
+║                                                           ║
+║  Created: $(date)                                         ║
+╚══════════════════════════════════════════════════════════╝

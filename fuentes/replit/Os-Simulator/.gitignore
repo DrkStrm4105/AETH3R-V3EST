@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gzS0_Memoria/
+S0_Memoria_V2_2/
+S0_Memoria_V2_3/
+
+# Credenciales de service account / claves — NUNCA commitear
+GOOGLE_APPLICATION_CREDENTIALS*.json
+*service-account*.json
+*-key.json
+*.pem
+*.p12

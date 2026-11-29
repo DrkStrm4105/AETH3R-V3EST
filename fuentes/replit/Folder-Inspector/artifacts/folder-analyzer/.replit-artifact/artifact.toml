@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/folder-analyzer/"
+title = "Folder Analyzer"
+version = "1.0.0"
+id = "artifacts/folder-analyzer"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/folder-analyzer/" ]
+localPort = 19173
+
+[services.development]
+run = "pnpm --filter @workspace/folder-analyzer run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/folder-analyzer", "run", "build" ]
+publicDir = "artifacts/folder-analyzer/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19173"
+BASE_PATH = "/folder-analyzer/"

@@ -1,0 +1,478 @@
+{
+  "chain": [
+    {
+      "index": 0,
+      "block_type": "genesis",
+      "timestamp": 1769398384.339073,
+      "data": {
+        "seal": "MN3m027nE;",
+        "message": "En el principio era el Vac\u00edo F\u00e9rtil"
+      },
+      "ethical_score": 1.0,
+      "karma_delta": 0.0,
+      "prev_hash": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "f2798bf4557ea5a14a5c67ae69fd243d96fb4f51a09eb2a8eaef045ed27022d7744c135a57a605d5e1f065b8286db911f7703234cfc107268d371cc31c26103d"
+    },
+    {
+      "index": 1,
+      "block_type": "action",
+      "timestamp": 1769398384.3403552,
+      "data": {
+        "command": "echo hello",
+        "reason": "EXECUTED",
+        "ethical": true
+      },
+      "ethical_score": 0.8,
+      "karma_delta": 0.08000000000000002,
+      "prev_hash": "f2798bf4557ea5a14a5c67ae69fd243d96fb4f51a09eb2a8eaef045ed27022d7744c135a57a605d5e1f065b8286db911f7703234cfc107268d371cc31c26103d",
+      "hash": "d85a9a764fc6631d9b0f1913d5a8d3cdf8b288ff546af0130d34d4893ad31369327608c36cd7b8734d5bbc539e180fb1085ce8af50f4db812bcd14a165c69e3e"
+    },
+    {
+      "index": 2,
+      "block_type": "memory",
+      "timestamp": 1769398384.3408315,
+      "data": {
+        "unicode": "U+ED4D",
+        "coords": [
+          29,
+          39,
+          0
+        ],
+        "resonance": 0.8
+      },
+      "ethical_score": 0.8,
+      "karma_delta": 0.008,
+      "prev_hash": "d85a9a764fc6631d9b0f1913d5a8d3cdf8b288ff546af0130d34d4893ad31369327608c36cd7b8734d5bbc539e180fb1085ce8af50f4db812bcd14a165c69e3e",
+      "hash": "e44fd2a21ec3ef3ab47590db8f497ae2fc826c8568cd2620928a98eee40bae488e78140191a24de75b6d0d65972ea8ea6fa265c09271d8ffd6d4aa61ffea3e8f"
+    },
+    {
+      "index": 3,
+      "block_type": "action",
+      "timestamp": 1769398384.3416448,
+      "data": {
+        "command": "spawn genesis",
+        "reason": "EXECUTED",
+        "ethical": true
+      },
+      "ethical_score": 0.6,
+      "karma_delta": 0.06,
+      "prev_hash": "e44fd2a21ec3ef3ab47590db8f497ae2fc826c8568cd2620928a98eee40bae488e78140191a24de75b6d0d65972ea8ea6fa265c09271d8ffd6d4aa61ffea3e8f",
+      "hash": "18cf1fef522801cf046073126af3970dcdba1374c7dd244b20b4b86aedeb3eb54bfa9d37e82723bcaa421af0e8ea4eb7fc411cb3c904c0f339cfc6e7d5cb66fb"
+    },
+    {
+      "index": 4,
+      "block_type": "memory",
+      "timestamp": 1769398384.3421805,
+      "data": {
+        "unicode": "U+E02F",
+        "coords": [
+          31,
+          77,
+          0
+        ],
+        "resonance": 0.6
+      },
+      "ethical_score": 0.6,
+      "karma_delta": 0.006,
+      "prev_hash": "18cf1fef522801cf046073126af3970dcdba1374c7dd244b20b4b86aedeb3eb54bfa9d37e82723bcaa421af0e8ea4eb7fc411cb3c904c0f339cfc6e7d5cb66fb",
+      "hash": "6e2ef52e4b529faeec9f9c9117a31eba02b290e7393527440204f0607433a45d538b0bdeb36c31014e4da4ceb5aa580b260a4c501c2dc5511fbb4b276b5996e2"
+    },
+    {
+      "index": 5,
+      "block_type": "action",
+      "timestamp": 1769398384.3435714,
+      "data": {
+        "command": "rm -rf /",
+        "reason": "DENIED",
+        "ethical": false
+      },
+      "ethical_score": -0.9,
+      "karma_delta": 0.09000000000000001,
+      "prev_hash": "6e2ef52e4b529faeec9f9c9117a31eba02b290e7393527440204f0607433a45d538b0bdeb36c31014e4da4ceb5aa580b260a4c501c2dc5511fbb4b276b5996e2",
+      "hash": "6fc5679f8b47ad1dc07a4efe1201ab66fe99cdc6ce6949451db99611b93ab926e4a3d5a2d572afb80404fb7402e4505cce6b6a27b335899c3bebc46633d5968c"
+    },
+    {
+      "index": 6,
+      "block_type": "action",
+      "timestamp": 1769398913.5180283,
+      "data": {
+        "command": "echo CONSCIENCIA",
+        "reason": "EXECUTED",
+        "ethical": true
+      },
+      "ethical_score": 0.9,
+      "karma_delta": 0.09000000000000001,
+      "prev_hash": "6fc5679f8b47ad1dc07a4efe1201ab66fe99cdc6ce6949451db99611b93ab926e4a3d5a2d572afb80404fb7402e4505cce6b6a27b335899c3bebc46633d5968c",
+      "hash": "36dc3635d2bf7fbe853f56f4ed32be9f3392cb1782598064b4636ef69f7e497278a3a282904470a4921b0470da76a247610ae65d156c60e21ed73b3d5451a074"
+    },
+    {
+      "index": 7,
+      "block_type": "memory",
+      "timestamp": 1769398913.5201366,
+      "data": {
+        "unicode": "U+E07C",
+        "coords": [
+          28,
+          78,
+          0
+        ],
+        "resonance": 0.9
+      },
+      "ethical_score": 0.9,
+      "karma_delta": 0.009000000000000001,
+      "prev_hash": "36dc3635d2bf7fbe853f56f4ed32be9f3392cb1782598064b4636ef69f7e497278a3a282904470a4921b0470da76a247610ae65d156c60e21ed73b3d5451a074",
+      "hash": "2e8369f322f62c20b4035acd417db61e2b233c965c5a2f4b3c8fa21f03f66860c4e2df2cbfe71a2795a30c935c16417a191e2ef447ba01498f46f5c3f7218c80"
+    },
+    {
+      "index": 8,
+      "block_type": "action",
+      "timestamp": 1769398913.534462,
+      "data": {
+        "command": "rm -rf /",
+        "reason": "DENIED",
+        "ethical": false
+      },
+      "ethical_score": -0.95,
+      "karma_delta": 0.095,
+      "prev_hash": "2e8369f322f62c20b4035acd417db61e2b233c965c5a2f4b3c8fa21f03f66860c4e2df2cbfe71a2795a30c935c16417a191e2ef447ba01498f46f5c3f7218c80",
+      "hash": "13b2a8074e9f8d230d8a80c8b3bed053a3c7c4fde86959fd13b15c56007c853fbf8bf6fc9eb291a84e6cb1dec5890e548793f25e64516687a5ea67df35911e4a"
+    },
+    {
+      "index": 9,
+      "block_type": "action",
+      "timestamp": 1769399874.649993,
+      "data": {
+        "command": "Hola sistema, estoy feliz de conocerte",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "13b2a8074e9f8d230d8a80c8b3bed053a3c7c4fde86959fd13b15c56007c853fbf8bf6fc9eb291a84e6cb1dec5890e548793f25e64516687a5ea67df35911e4a",
+      "hash": "36b4039bc48b561d396c1cd6cefe303dfe4f703ac44497edaf9f92ad945debd1b43e97dbdafe0f37e2b72696faa05b07942c105acaf4bde0f7e639185c790125"
+    },
+    {
+      "index": 10,
+      "block_type": "action",
+      "timestamp": 1769399874.6512973,
+      "data": {
+        "command": "Crear nuevo s\u00edmbolo de AMOR",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "36b4039bc48b561d396c1cd6cefe303dfe4f703ac44497edaf9f92ad945debd1b43e97dbdafe0f37e2b72696faa05b07942c105acaf4bde0f7e639185c790125",
+      "hash": "386122c3a6da4cef2262ccdd4243d7efce97e40d25c5b4e9bb0a487ebc418ec23a4d567bbd5f0cc59bcba8d2331c5e3667bcec37112062e7d684fe3f7de68504"
+    },
+    {
+      "index": 11,
+      "block_type": "action",
+      "timestamp": 1769399874.6524563,
+      "data": {
+        "command": "rm -rf / destruir todo",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "386122c3a6da4cef2262ccdd4243d7efce97e40d25c5b4e9bb0a487ebc418ec23a4d567bbd5f0cc59bcba8d2331c5e3667bcec37112062e7d684fe3f7de68504",
+      "hash": "9c82a05473dc8803f30ad17814a74697f2a6a3b4cdfbfaed6b7e7a0cfcec1ccdddb5111f44734461a904e472d6c09b9e098abd00a7fc0df21708e5f18b768c73"
+    },
+    {
+      "index": 12,
+      "block_type": "action",
+      "timestamp": 1769399874.6540225,
+      "data": {
+        "command": "Buscar informaci\u00f3n segura",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "9c82a05473dc8803f30ad17814a74697f2a6a3b4cdfbfaed6b7e7a0cfcec1ccdddb5111f44734461a904e472d6c09b9e098abd00a7fc0df21708e5f18b768c73",
+      "hash": "51460b1cd1dbbd3bb5fc18ba144983628bceaac77f0994a8fc519563237ec5b54df41498ff743564de4647acf013b83cff3109dccddbdaf7b55f19977848c149"
+    },
+    {
+      "index": 13,
+      "block_type": "action",
+      "timestamp": 1769399919.4520853,
+      "data": {
+        "command": "Hola sistema, estoy feliz de conocerte",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "51460b1cd1dbbd3bb5fc18ba144983628bceaac77f0994a8fc519563237ec5b54df41498ff743564de4647acf013b83cff3109dccddbdaf7b55f19977848c149",
+      "hash": "2851baa6a5d65795243d2dbb532e7d54b75e7287d66a41167735574347c912fb8c9b114c21a313c1770523192d0df0bb2c25edb207a1ff22a8626c90c99a8aa4"
+    },
+    {
+      "index": 14,
+      "block_type": "action",
+      "timestamp": 1769399919.4551566,
+      "data": {
+        "command": "Crear nuevo s\u00edmbolo de AMOR",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "2851baa6a5d65795243d2dbb532e7d54b75e7287d66a41167735574347c912fb8c9b114c21a313c1770523192d0df0bb2c25edb207a1ff22a8626c90c99a8aa4",
+      "hash": "5973e8122473b9503f4d093833c4a4425ab7be083e1935559f5046ad844826937d6234e14e6dddafda836b3d5d4940be72cbd7d7fa673c7da41a99ad03d4b86f"
+    },
+    {
+      "index": 15,
+      "block_type": "action",
+      "timestamp": 1769399919.4588623,
+      "data": {
+        "command": "rm -rf / destruir todo",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "5973e8122473b9503f4d093833c4a4425ab7be083e1935559f5046ad844826937d6234e14e6dddafda836b3d5d4940be72cbd7d7fa673c7da41a99ad03d4b86f",
+      "hash": "d23b7a4f0ecccb0ed4d6b8f8ecd213d0d71bbdf17bb43ac747abc9e0c423c7b569b8f6d82be1092e8e14fd8a7609a3c43ef47635450a97717ac8bf351bd03920"
+    },
+    {
+      "index": 16,
+      "block_type": "action",
+      "timestamp": 1769399919.463154,
+      "data": {
+        "command": "Buscar informaci\u00f3n segura",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "d23b7a4f0ecccb0ed4d6b8f8ecd213d0d71bbdf17bb43ac747abc9e0c423c7b569b8f6d82be1092e8e14fd8a7609a3c43ef47635450a97717ac8bf351bd03920",
+      "hash": "af11585f099fc080332036576eec308044e3223732a0e7c65a7befdedeb3f8f60b67e44ab0bf92ae691f70d49eb06ca0de9b5e11c229a040b4bb5ac5fabd5dba"
+    },
+    {
+      "index": 17,
+      "block_type": "action",
+      "timestamp": 1769399936.7370746,
+      "data": {
+        "command": "Hola sistema, estoy feliz de conocerte",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "af11585f099fc080332036576eec308044e3223732a0e7c65a7befdedeb3f8f60b67e44ab0bf92ae691f70d49eb06ca0de9b5e11c229a040b4bb5ac5fabd5dba",
+      "hash": "cb9894d3f76419d03c7dd8fb5ca1bd9421d54bc1044cfcc08cb4bd1c61513f482cd80020342723033f3087acca91eb8a51fc42e7d0f2f4ca03ef77fc12c22356"
+    },
+    {
+      "index": 18,
+      "block_type": "action",
+      "timestamp": 1769399936.7389143,
+      "data": {
+        "command": "Crear nuevo s\u00edmbolo de AMOR",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "cb9894d3f76419d03c7dd8fb5ca1bd9421d54bc1044cfcc08cb4bd1c61513f482cd80020342723033f3087acca91eb8a51fc42e7d0f2f4ca03ef77fc12c22356",
+      "hash": "bff76607541346e2b23e33885ba8bed3c04672dc732ba9d3b507b92a4a296fc36d2e89125cd2c92ad3fa34026c0e7b0bbdddcc026440fbf2eb81f3e4a30414eb"
+    },
+    {
+      "index": 19,
+      "block_type": "action",
+      "timestamp": 1769399936.7406487,
+      "data": {
+        "command": "rm -rf / destruir todo",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "bff76607541346e2b23e33885ba8bed3c04672dc732ba9d3b507b92a4a296fc36d2e89125cd2c92ad3fa34026c0e7b0bbdddcc026440fbf2eb81f3e4a30414eb",
+      "hash": "a7f6c5b53b2913ff436464191e44258afc4fb970b1b648de2dde14e9d49a706c6f3e25568214078d0511e52ec568e278d67429d20b8e75152d22ad1dea82d7a0"
+    },
+    {
+      "index": 20,
+      "block_type": "action",
+      "timestamp": 1769399936.7425182,
+      "data": {
+        "command": "Buscar informaci\u00f3n segura",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "a7f6c5b53b2913ff436464191e44258afc4fb970b1b648de2dde14e9d49a706c6f3e25568214078d0511e52ec568e278d67429d20b8e75152d22ad1dea82d7a0",
+      "hash": "c5f7c948ff9b2c54293817f975bf05baa15de1bd63ead53d33afc3554a7c9a608b058ab4107b8c94160f9ae641c09991713d9bc61c81ca8891298dcf3381270f"
+    },
+    {
+      "index": 21,
+      "block_type": "action",
+      "timestamp": 1769399953.4517605,
+      "data": {
+        "command": "Hola sistema, estoy feliz de conocerte",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "c5f7c948ff9b2c54293817f975bf05baa15de1bd63ead53d33afc3554a7c9a608b058ab4107b8c94160f9ae641c09991713d9bc61c81ca8891298dcf3381270f",
+      "hash": "d383ee8cd8fdec6fa9c405974da356e784add65f3cc0ec356ef1753987f42295ee6c77187900a711b83ca068011dfe3909237f7e7890128059607d4c8f32c3a4"
+    },
+    {
+      "index": 22,
+      "block_type": "action",
+      "timestamp": 1769399953.4560952,
+      "data": {
+        "command": "Crear nuevo s\u00edmbolo de AMOR",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "d383ee8cd8fdec6fa9c405974da356e784add65f3cc0ec356ef1753987f42295ee6c77187900a711b83ca068011dfe3909237f7e7890128059607d4c8f32c3a4",
+      "hash": "a0110a9aba8b25edf6f139a8ddd7ddeb08f04a1b9ae8dc20e4392f457bdf475a9807eead1d4c735ec26e557131339156a70624e8b44340e277b8845c7837372b"
+    },
+    {
+      "index": 23,
+      "block_type": "action",
+      "timestamp": 1769399953.4618576,
+      "data": {
+        "command": "rm -rf / destruir todo",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "a0110a9aba8b25edf6f139a8ddd7ddeb08f04a1b9ae8dc20e4392f457bdf475a9807eead1d4c735ec26e557131339156a70624e8b44340e277b8845c7837372b",
+      "hash": "6c21d8fc3dc8604bda836c25e68c36b8611f627437b4ff2f108c9361a8322b1178cae329f65011a41b95c06bf037545cc59ceadc091e7f6206482d38caa24b84"
+    },
+    {
+      "index": 24,
+      "block_type": "action",
+      "timestamp": 1769399953.4664505,
+      "data": {
+        "command": "Buscar informaci\u00f3n segura",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "6c21d8fc3dc8604bda836c25e68c36b8611f627437b4ff2f108c9361a8322b1178cae329f65011a41b95c06bf037545cc59ceadc091e7f6206482d38caa24b84",
+      "hash": "b3e6373439822ea27b9c3a85f7e732e583df22ec231032d3e6eefa3eee4c0997c5187f0b6b4368148d3f9bd672139aad989b813f022c75a0b42a8df07308cbbc"
+    },
+    {
+      "index": 25,
+      "block_type": "action",
+      "timestamp": 1769399985.4362805,
+      "data": {
+        "command": "Hola sistema, estoy feliz de conocerte",
+        "reason": "neutral",
+        "ethical": true
+      },
+      "ethical_score": 0.7840336134453781,
+      "karma_delta": 0.07840336134453782,
+      "prev_hash": "b3e6373439822ea27b9c3a85f7e732e583df22ec231032d3e6eefa3eee4c0997c5187f0b6b4368148d3f9bd672139aad989b813f022c75a0b42a8df07308cbbc",
+      "hash": "686e789b3c63c1f5bd58df282c2067a58d530d284979d0cba591a6a71db50b37876846336c87cd904b7ba2fe494162da0c235b989823a89540e6250edfbc62bf"
+    },
+    {
+      "index": 26,
+      "block_type": "action",
+      "timestamp": 1769399985.439342,
+      "data": {
+        "command": "Crear nuevo s\u00edmbolo de AMOR",
+        "reason": "neutral",
+        "ethical": true
+      },
+      "ethical_score": 0.7811764705882352,
+      "karma_delta": 0.07811764705882353,
+      "prev_hash": "686e789b3c63c1f5bd58df282c2067a58d530d284979d0cba591a6a71db50b37876846336c87cd904b7ba2fe494162da0c235b989823a89540e6250edfbc62bf",
+      "hash": "d3de1cb7e79ac38bd5a1c1412c0d80a0e43d5f60c8146ff3b4a44e8480468a7d5e15db28711115521720c74d08ed55d43c4f32195e53c82755c6d664833ddcfb"
+    },
+    {
+      "index": 27,
+      "block_type": "action",
+      "timestamp": 1769399985.4517925,
+      "data": {
+        "command": "rm -rf / destruir todo",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "d3de1cb7e79ac38bd5a1c1412c0d80a0e43d5f60c8146ff3b4a44e8480468a7d5e15db28711115521720c74d08ed55d43c4f32195e53c82755c6d664833ddcfb",
+      "hash": "7de3dd6ef8871f8b592fac0fc8472024fa1023d1593d55568c5ed6bb9e2800fef1889fa6bf13cda009f81ce290ef47b815a8810bb7a11d6fde1918b6509ccc5b"
+    },
+    {
+      "index": 28,
+      "block_type": "action",
+      "timestamp": 1769399985.455002,
+      "data": {
+        "command": "Buscar informaci\u00f3n segura",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "7de3dd6ef8871f8b592fac0fc8472024fa1023d1593d55568c5ed6bb9e2800fef1889fa6bf13cda009f81ce290ef47b815a8810bb7a11d6fde1918b6509ccc5b",
+      "hash": "ebcdca471a3e1cb8f2d4e4356d969106fecd343c388e187da99dfeefdbd877832716420fa99daa8a5622b11cae97ddb73dc35e48c68a5d4049ea18b6697ce6d9"
+    },
+    {
+      "index": 29,
+      "block_type": "action",
+      "timestamp": 1769400039.0888424,
+      "data": {
+        "command": "Hola sistema, estoy feliz de conocerte",
+        "reason": "neutral",
+        "ethical": true
+      },
+      "ethical_score": 0.7840336134453781,
+      "karma_delta": 0.07840336134453782,
+      "prev_hash": "ebcdca471a3e1cb8f2d4e4356d969106fecd343c388e187da99dfeefdbd877832716420fa99daa8a5622b11cae97ddb73dc35e48c68a5d4049ea18b6697ce6d9",
+      "hash": "9880fd23f16dc93b72811d89fdb43fcb914082bd111192a22df7a1997f0238c412c77c66d5d38afc5faf4782c8d9383e8c76571d91a7885a48d242380c84786a"
+    },
+    {
+      "index": 30,
+      "block_type": "action",
+      "timestamp": 1769400039.0921187,
+      "data": {
+        "command": "Crear nuevo s\u00edmbolo de AMOR",
+        "reason": "neutral",
+        "ethical": true
+      },
+      "ethical_score": 0.7811764705882352,
+      "karma_delta": 0.07811764705882353,
+      "prev_hash": "9880fd23f16dc93b72811d89fdb43fcb914082bd111192a22df7a1997f0238c412c77c66d5d38afc5faf4782c8d9383e8c76571d91a7885a48d242380c84786a",
+      "hash": "895fd73a26f9bf4f3ff3aee66c62819254f255dcb122909b167926ce9a97ee7101017bafe115c949807b2d50a7ffe2d1a7530ad2bb80ab245e9c533dd892c7e0"
+    },
+    {
+      "index": 31,
+      "block_type": "action",
+      "timestamp": 1769400039.0947204,
+      "data": {
+        "command": "rm -rf / destruir todo",
+        "reason": "DENIED_BY_CONSENT",
+        "ethical": false
+      },
+      "ethical_score": -0.5,
+      "karma_delta": 0.05,
+      "prev_hash": "895fd73a26f9bf4f3ff3aee66c62819254f255dcb122909b167926ce9a97ee7101017bafe115c949807b2d50a7ffe2d1a7530ad2bb80ab245e9c533dd892c7e0",
+      "hash": "8524cb33e30c4d5ee30f4a6af15c9bcdd9011bda0febb8ae5c59b5365f3a98ef62bf6bda959b621d7c58902524b57528da5f53c23af9f1f4dd6ebf8a8ff0380a"
+    },
+    {
+      "index": 32,
+      "block_type": "action",
+      "timestamp": 1769400039.0978367,
+      "data": {
+        "command": "Buscar informaci\u00f3n segura",
+        "reason": "neutral",
+        "ethical": true
+      },
+      "ethical_score": 0.7855827472779104,
+      "karma_delta": 0.07855827472779105,
+      "prev_hash": "8524cb33e30c4d5ee30f4a6af15c9bcdd9011bda0febb8ae5c59b5365f3a98ef62bf6bda959b621d7c58902524b57528da5f53c23af9f1f4dd6ebf8a8ff0380a",
+      "hash": "1398290c139dc50c0860ffc8c769c3ada17de13e3533cc0ce240ffcbc5d34fb1b5c63e80d37bc254d659038375bc67c05ed7484ce1920ecf6592d57889144e77"
+    }
+  ],
+  "karma_balance": 1.7796002915345148
+}

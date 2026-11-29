@@ -1,0 +1,16 @@
+{
+  "chain": [
+    {
+      "index": 0,
+      "timestamp": 1769403951.9514117,
+      "action": "GENESIS",
+      "data": {
+        "message": "In principio erat Verbum"
+      },
+      "karma_delta": 0.0,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "2a739721545b9947e1ce906fa79ad655637a5237ef5b57401c42696f7f8c2906"
+    }
+  ],
+  "total_karma": 0.0
+}

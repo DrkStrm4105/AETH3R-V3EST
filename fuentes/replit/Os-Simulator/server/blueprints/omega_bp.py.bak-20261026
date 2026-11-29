@@ -1,0 +1,67 @@
+from flask import Blueprint, request, jsonify
+
+bp = Blueprint('omega', __name__)
+
+
+@bp.route('/api/omega/dashboard', methods=['GET'])
+def omega_vortex_dashboard():
+    try:
+        from server.omega_vortex import get_omega_dashboard
+        return jsonify(get_omega_dashboard())
+    except Exception as e:
+        return jsonify({
+            'phase': 'ORDER', 'currentTick': 0, 'totalTicks': 367,
+            'phaseProgress': 0, 'goldenFrequency': 1.618,
+            'elapsedCycles': 0, 'portfolioValue': 558807,
+            'projectedValue': 11350000, 'portfolio': [],
+            'opportunity': 0, 'fundBalance': 558807,
+            'totalValueGenerated': 0, 'totalEnergyConsumed': 0,
+            'heartbeatCount': 0, 'recentActions': [],
+            'error': str(e)
+        })
+
+@bp.route('/api/omega/heartbeat', methods=['POST'])
+def omega_vortex_heartbeat():
+    try:
+        from server.omega_vortex import omega_heartbeat as do_heartbeat
+        result = do_heartbeat()
+        return jsonify({'success': True, **result})
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e)}), 500
+
+@bp.route('/api/omega/portfolio', methods=['GET'])
+def omega_vortex_portfolio():
+    try:
+        from server.omega_vortex import get_omega_portfolio
+        return jsonify({'success': True, 'portfolio': get_omega_portfolio()})
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e), 'portfolio': []}), 500
+
+@bp.route('/api/omega/valuation', methods=['GET'])
+def omega_vortex_valuation():
+    try:
+        from server.omega_vortex import get_omega_valuation
+        return jsonify(get_omega_valuation())
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e)}), 500
+
+@bp.route('/api/omega/offices', methods=['GET'])
+def omega_offices():
+    try:
+        from server.omega_vortex import get_omega_vortex
+        vortex = get_omega_vortex()
+        offices_info = vortex.market.get_offices_info()
+        coverage = {}
+        for pid, patent in vortex.ip_portfolio.items():
+            for office in patent.offices:
+                if office not in coverage:
+                    coverage[office] = []
+                coverage[office].append(pid)
+        return jsonify({
+            'success': True,
+            **offices_info,
+            'patent_coverage': coverage,
+            'total_filings': sum(len(p.offices) for p in vortex.ip_portfolio.values()),
+        })
+    except Exception as e:
+        return jsonify({'success': False, 'error': str(e)}), 500

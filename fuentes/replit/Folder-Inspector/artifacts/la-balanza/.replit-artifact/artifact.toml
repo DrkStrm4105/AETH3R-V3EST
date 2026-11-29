@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/la-balanza/"
+title = "La Balanza"
+version = "1.0.0"
+id = "artifacts/la-balanza"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/la-balanza/" ]
+localPort = 25821
+
+[services.development]
+run = "pnpm --filter @workspace/la-balanza run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/la-balanza", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/la-balanza", "run", "serve" ]
+
+[services.env]
+PORT = "25821"
+BASE_PATH = "/la-balanza/"

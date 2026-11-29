@@ -1,0 +1,38 @@
+{
+  "hash_vibracional": "ea281c140d1bb5039945a97255ca5ecec5d5d605f5ed6e83a7e4751d6d30acb4",
+  "mantra": "Aamaa",
+  "base": "PHI",
+  "data": {
+    "id": "d923a499c4d551c3",
+    "request_id": "6da88221f821d554",
+    "estado": "pendiente",
+    "dominio": "github.com",
+    "permisos": [
+      "session_id",
+      "preferencias_basicas",
+      "timezone"
+    ],
+    "tiempo_acceso_segundos": 235.623059,
+    "alcance": "sesion_actual",
+    "granularidad": "parcial",
+    "compensacion_tipo": "servicio",
+    "compensacion_valor": 0.012,
+    "sello_fonemico": "Aamaa",
+    "hash_contrato": "2659f3fc45c821ffbb645d3502108de1",
+    "bloch_geometry": {
+      "sphere_id": "b9c34a34",
+      "num_bings": 6,
+      "geometry_shape": "hexagon",
+      "harmonic_center": {
+        "x": -0.07346565132993225,
+        "y": -0.056324741557388036,
+        "z": -1.4802973661668753e-16
+      }
+    }
+  },
+  "timestamp": 1769994196.5033202,
+  "access_count": 0,
+  "last_accessed": 0.0,
+  "crystallized": false,
+  "frequency_signature": []
+}

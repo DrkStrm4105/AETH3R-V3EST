@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# pre-merge-commit — Hook de git ejecutado antes de crear un merge commit.
+#
+# Git lo llama automáticamente en git merge cuando se va a crear un commit de
+# merge (no en fast-forward merges). Si este script termina con exit != 0,
+# git aborta el merge.
+#
+# Requisito: DATABASE_URL debe estar definida en el entorno del operador.
+# Opcional:  GOOGLE_APPLICATION_CREDENTIALS_JSON activa la subida a GCS.
+#
+# Instalación: bash scripts/install_pre_merge_hook.sh
+# Runbook:     docs/RUNBOOK_BLACKOUT_BACKUP.md §9
+set -euo pipefail
+
+REPO_DIR="$(git rev-parse --show-toplevel)"
+
+echo "[pre-merge-commit] Ejecutando backup pre-merge obligatorio..."
+
+exec bash "${REPO_DIR}/scripts/pre_merge_backup.sh"

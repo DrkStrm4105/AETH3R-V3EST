@@ -1,0 +1,2169 @@
+{
+  "created_at": "2026-01-23T19:54:20.173914",
+  "last_update": "2026-01-24T17:06:21.351973",
+  "events": [
+    {
+      "timestamp": "2026-01-23T19:54:50.188705",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-23T19:54:50.188691",
+        "expression": "@[+1] / 0",
+        "tokens": null,
+        "resonance": 1.0,
+        "mode": "normal"
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T19:54:50.234290",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-23T19:54:50.234277",
+        "expression": "@[+1] / 0",
+        "tokens": null,
+        "resonance": 1.0,
+        "mode": "creative"
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:14:45.412979",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:14:45.412926",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.32324,
+            "interval": 30.0,
+            "next_run_in": 29.67676
+          },
+          "memory_sync": {
+            "last_run_ago": 0.323248,
+            "interval": 60.0,
+            "next_run_in": 59.676752
+          }
+        },
+        "system_uptime": 0.323238
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:18:43.645520",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-23T20:18:43.645498",
+        "expression": "0. +1 !",
+        "tokens": null,
+        "resonance": 0.7071067811865475,
+        "mode": "normal"
+      },
+      "resonance": 0.7071067811865475
+    },
+    {
+      "timestamp": "2026-01-23T20:18:43.885268",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-23T20:18:43.885249",
+        "expression": "0. +1 !",
+        "tokens": null,
+        "resonance": 0.7071067811865475,
+        "mode": "normal"
+      },
+      "resonance": 0.7071067811865475
+    },
+    {
+      "timestamp": "2026-01-23T20:19:59.264153",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:19:59.263362",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000924,
+            "interval": 30.0,
+            "next_run_in": 29.999076
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000929,
+            "interval": 60.0,
+            "next_run_in": 59.999071
+          }
+        },
+        "system_uptime": 0.000927
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:24:59.398870",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:24:59.398837",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000803,
+            "interval": 30.0,
+            "next_run_in": 29.999197
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000808,
+            "interval": 60.0,
+            "next_run_in": 59.999192
+          },
+          "health_check": {
+            "last_run_ago": 300.136407,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.136409,
+            "interval": 600.0,
+            "next_run_in": 299.863591
+          }
+        },
+        "system_uptime": 0.000818
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:29:59.796367",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:29:59.796338",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001569,
+            "interval": 30.0,
+            "next_run_in": 29.998431
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001574,
+            "interval": 60.0,
+            "next_run_in": 59.998426
+          },
+          "health_check": {
+            "last_run_ago": 300.398307,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.533906,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.001584
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:35:00.055376",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:35:00.055353",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.00056,
+            "interval": 30.0,
+            "next_run_in": 29.99944
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000564,
+            "interval": 60.0,
+            "next_run_in": 59.999436
+          },
+          "health_check": {
+            "last_run_ago": 300.260586,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.260588,
+            "interval": 600.0,
+            "next_run_in": 299.739412
+          }
+        },
+        "system_uptime": 0.000576
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:40:00.203509",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:40:00.203484",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000761,
+            "interval": 30.0,
+            "next_run_in": 29.999239
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000765,
+            "interval": 60.0,
+            "next_run_in": 59.999235
+          },
+          "health_check": {
+            "last_run_ago": 300.148698,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.40872,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000777
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:45:00.594799",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:45:00.594767",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000825,
+            "interval": 30.0,
+            "next_run_in": 29.999175
+          },
+          "memory_sync": {
+            "last_run_ago": 0.00083,
+            "interval": 60.0,
+            "next_run_in": 59.99917
+          },
+          "health_check": {
+            "last_run_ago": 300.392056,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.392058,
+            "interval": 600.0,
+            "next_run_in": 299.607942
+          }
+        },
+        "system_uptime": 0.000839
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:50:00.651731",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:50:00.651707",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000915,
+            "interval": 30.0,
+            "next_run_in": 29.999085
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000919,
+            "interval": 60.0,
+            "next_run_in": 59.999081
+          },
+          "health_check": {
+            "last_run_ago": 300.057765,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.448991,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000931
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T20:55:00.787439",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T20:55:00.787411",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000774,
+            "interval": 30.0,
+            "next_run_in": 29.999226
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000779,
+            "interval": 60.0,
+            "next_run_in": 59.999221
+          },
+          "health_check": {
+            "last_run_ago": 300.136625,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.136628,
+            "interval": 600.0,
+            "next_run_in": 299.863372
+          }
+        },
+        "system_uptime": 0.000792
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T21:00:01.007044",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T21:00:01.007016",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000714,
+            "interval": 30.0,
+            "next_run_in": 29.999286
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000719,
+            "interval": 60.0,
+            "next_run_in": 59.999281
+          },
+          "health_check": {
+            "last_run_ago": 300.220388,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.356235,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000729
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T21:05:01.508819",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T21:05:01.508787",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000704,
+            "interval": 30.0,
+            "next_run_in": 29.999296
+          },
+          "memory_sync": {
+            "last_run_ago": 0.00071,
+            "interval": 60.0,
+            "next_run_in": 59.99929
+          },
+          "health_check": {
+            "last_run_ago": 300.502494,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.502496,
+            "interval": 600.0,
+            "next_run_in": 299.497504
+          }
+        },
+        "system_uptime": 0.000721
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T21:10:01.751202",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T21:10:01.751173",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000808,
+            "interval": 30.0,
+            "next_run_in": 29.999192
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000813,
+            "interval": 60.0,
+            "next_run_in": 59.999187
+          },
+          "health_check": {
+            "last_run_ago": 300.243096,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.744881,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000825
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T21:15:02.238073",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T21:15:02.238049",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000703,
+            "interval": 30.0,
+            "next_run_in": 29.999297
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000707,
+            "interval": 60.0,
+            "next_run_in": 59.999293
+          },
+          "health_check": {
+            "last_run_ago": 300.487687,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.48769,
+            "interval": 600.0,
+            "next_run_in": 299.51231
+          }
+        },
+        "system_uptime": 0.000719
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T21:20:02.371242",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T21:20:02.371214",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000729,
+            "interval": 30.0,
+            "next_run_in": 29.999271
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000734,
+            "interval": 60.0,
+            "next_run_in": 59.999266
+          },
+          "health_check": {
+            "last_run_ago": 300.133876,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.620858,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000745
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-23T21:25:02.803321",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-23T21:25:02.803300",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000573,
+            "interval": 30.0,
+            "next_run_in": 29.999427
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000577,
+            "interval": 60.0,
+            "next_run_in": 59.999423
+          },
+          "health_check": {
+            "last_run_ago": 300.432816,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.432818,
+            "interval": 600.0,
+            "next_run_in": 299.567182
+          }
+        },
+        "system_uptime": 0.00059
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T01:48:35.807830",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T01:48:35.807797",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001469,
+            "interval": 30.0,
+            "next_run_in": 29.998531
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001474,
+            "interval": 60.0,
+            "next_run_in": 59.998526
+          }
+        },
+        "system_uptime": 0.001471
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T01:53:36.272831",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T01:53:36.272789",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.002232,
+            "interval": 30.0,
+            "next_run_in": 29.997768
+          },
+          "memory_sync": {
+            "last_run_ago": 0.002238,
+            "interval": 60.0,
+            "next_run_in": 59.997762
+          },
+          "health_check": {
+            "last_run_ago": 300.466473,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.466476,
+            "interval": 600.0,
+            "next_run_in": 299.533524
+          }
+        },
+        "system_uptime": 0.002246
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T01:58:36.386403",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T01:58:36.386373",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001012,
+            "interval": 30.0,
+            "next_run_in": 29.998988
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001017,
+            "interval": 60.0,
+            "next_run_in": 59.998983
+          },
+          "health_check": {
+            "last_run_ago": 300.115816,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.580052,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.001029
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:01:24.990073",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:01:24.990025",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.049715,
+            "interval": 30.0,
+            "next_run_in": 29.950285
+          },
+          "memory_sync": {
+            "last_run_ago": 0.049722,
+            "interval": 60.0,
+            "next_run_in": 59.950278
+          }
+        },
+        "system_uptime": 0.049712
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:06:25.080731",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:06:25.080701",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000939,
+            "interval": 30.0,
+            "next_run_in": 29.999061
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000943,
+            "interval": 60.0,
+            "next_run_in": 59.999057
+          },
+          "health_check": {
+            "last_run_ago": 300.140383,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.140385,
+            "interval": 600.0,
+            "next_run_in": 299.859615
+          }
+        },
+        "system_uptime": 0.000952
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:11:25.470057",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:11:25.470025",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000779,
+            "interval": 30.0,
+            "next_run_in": 29.999221
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000784,
+            "interval": 60.0,
+            "next_run_in": 59.999216
+          },
+          "health_check": {
+            "last_run_ago": 300.39027,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.529712,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000796
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:16:25.579182",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:16:25.579157",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000927,
+            "interval": 30.0,
+            "next_run_in": 29.999073
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000932,
+            "interval": 60.0,
+            "next_run_in": 59.999068
+          },
+          "health_check": {
+            "last_run_ago": 300.109913,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.109915,
+            "interval": 600.0,
+            "next_run_in": 299.890085
+          }
+        },
+        "system_uptime": 0.000945
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:21:25.844868",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:21:25.844846",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.00079,
+            "interval": 30.0,
+            "next_run_in": 29.99921
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000794,
+            "interval": 60.0,
+            "next_run_in": 59.999206
+          },
+          "health_check": {
+            "last_run_ago": 300.26662,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.375602,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000805
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:26:26.073362",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:26:26.073308",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.002522,
+            "interval": 30.0,
+            "next_run_in": 29.997478
+          },
+          "memory_sync": {
+            "last_run_ago": 0.002529,
+            "interval": 60.0,
+            "next_run_in": 59.997471
+          },
+          "health_check": {
+            "last_run_ago": 300.229285,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.229288,
+            "interval": 600.0,
+            "next_run_in": 299.770712
+          }
+        },
+        "system_uptime": 0.002522
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:29:13.056638",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T02:29:13.055752",
+        "expression": "help",
+        "tokens": null,
+        "resonance": 0,
+        "mode": "normal"
+      },
+      "resonance": 0
+    },
+    {
+      "timestamp": "2026-01-24T02:29:13.083398",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T02:29:13.083386",
+        "expression": "help",
+        "tokens": null,
+        "resonance": 0,
+        "mode": "contemplative"
+      },
+      "resonance": 0
+    },
+    {
+      "timestamp": "2026-01-24T02:29:13.098585",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:29:13.056588",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001507,
+            "interval": 30.0,
+            "next_run_in": 29.998493
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001513,
+            "interval": 60.0,
+            "next_run_in": 59.998487
+          }
+        },
+        "system_uptime": 0.001512
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:31:26.189991",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:31:26.189901",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000635,
+            "interval": 30.0,
+            "next_run_in": 29.999365
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000641,
+            "interval": 60.0,
+            "next_run_in": 59.999359
+          },
+          "health_check": {
+            "last_run_ago": 300.119161,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.345918,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000649
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:32:06.036698",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:32:06.036648",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.038518,
+            "interval": 30.0,
+            "next_run_in": 29.961482
+          },
+          "memory_sync": {
+            "last_run_ago": 0.038525,
+            "interval": 60.0,
+            "next_run_in": 59.961475
+          }
+        },
+        "system_uptime": 0.038516
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:36:26.335502",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:36:26.335480",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000592,
+            "interval": 30.0,
+            "next_run_in": 29.999408
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000596,
+            "interval": 60.0,
+            "next_run_in": 59.999404
+          },
+          "health_check": {
+            "last_run_ago": 300.146157,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.146158,
+            "interval": 600.0,
+            "next_run_in": 299.853842
+          }
+        },
+        "system_uptime": 0.000608
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:37:06.146677",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:37:06.146633",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.078307,
+            "interval": 30.0,
+            "next_run_in": 29.921693
+          },
+          "memory_sync": {
+            "last_run_ago": 0.078312,
+            "interval": 60.0,
+            "next_run_in": 59.921688
+          },
+          "health_check": {
+            "last_run_ago": 300.148505,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.148508,
+            "interval": 600.0,
+            "next_run_in": 299.851492
+          }
+        },
+        "system_uptime": 0.078324
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:37:49.574998",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T02:37:49.574367",
+        "expression": "help",
+        "tokens": null,
+        "resonance": 0,
+        "mode": "normal"
+      },
+      "resonance": 0
+    },
+    {
+      "timestamp": "2026-01-24T02:37:49.644119",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T02:37:49.644105",
+        "expression": "help",
+        "tokens": null,
+        "resonance": 0,
+        "mode": "contemplative"
+      },
+      "resonance": 0
+    },
+    {
+      "timestamp": "2026-01-24T02:37:49.666482",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:37:49.574948",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001188,
+            "interval": 30.0,
+            "next_run_in": 29.998812
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001193,
+            "interval": 60.0,
+            "next_run_in": 59.998807
+          }
+        },
+        "system_uptime": 0.001188
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:41:26.483249",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:41:26.483214",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000992,
+            "interval": 30.0,
+            "next_run_in": 29.999008
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000998,
+            "interval": 60.0,
+            "next_run_in": 59.999002
+          },
+          "health_check": {
+            "last_run_ago": 300.148339,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.293902,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.001009
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:42:06.257314",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:42:06.257287",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000654,
+            "interval": 30.0,
+            "next_run_in": 29.999346
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000659,
+            "interval": 60.0,
+            "next_run_in": 59.999341
+          },
+          "health_check": {
+            "last_run_ago": 300.188957,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.25915,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000668
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:42:37.115685",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T02:42:37.115670",
+        "expression": "0. +1 !",
+        "tokens": null,
+        "resonance": 0.7071067811865475,
+        "mode": "contemplative"
+      },
+      "resonance": 0.7071067811865475
+    },
+    {
+      "timestamp": "2026-01-24T02:42:37.291157",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T02:42:37.291139",
+        "expression": "0. +1 !",
+        "tokens": null,
+        "resonance": 0.7071067811865475,
+        "mode": "normal"
+      },
+      "resonance": 0.7071067811865475
+    },
+    {
+      "timestamp": "2026-01-24T02:42:49.810467",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:42:49.810426",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.051802,
+            "interval": 30.0,
+            "next_run_in": 29.948198
+          },
+          "memory_sync": {
+            "last_run_ago": 0.051807,
+            "interval": 60.0,
+            "next_run_in": 59.948193
+          },
+          "health_check": {
+            "last_run_ago": 300.236682,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.236685,
+            "interval": 600.0,
+            "next_run_in": 299.763315
+          }
+        },
+        "system_uptime": 0.051808
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:46:26.591041",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:46:26.591009",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000934,
+            "interval": 30.0,
+            "next_run_in": 29.999066
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000939,
+            "interval": 60.0,
+            "next_run_in": 59.999061
+          },
+          "health_check": {
+            "last_run_ago": 300.108793,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.108795,
+            "interval": 600.0,
+            "next_run_in": 299.891205
+          }
+        },
+        "system_uptime": 0.000949
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:47:06.415754",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:47:06.415731",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000786,
+            "interval": 30.0,
+            "next_run_in": 29.999214
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000789,
+            "interval": 60.0,
+            "next_run_in": 59.999211
+          },
+          "health_check": {
+            "last_run_ago": 300.159102,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.159103,
+            "interval": 600.0,
+            "next_run_in": 299.840897
+          }
+        },
+        "system_uptime": 0.000802
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:47:49.840714",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:47:49.840693",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000568,
+            "interval": 30.0,
+            "next_run_in": 29.999432
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000571,
+            "interval": 60.0,
+            "next_run_in": 59.999429
+          },
+          "health_check": {
+            "last_run_ago": 300.082063,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.266938,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000581
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:51:26.741745",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:51:26.741717",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.00085,
+            "interval": 30.0,
+            "next_run_in": 29.99915
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000855,
+            "interval": 60.0,
+            "next_run_in": 59.999145
+          },
+          "health_check": {
+            "last_run_ago": 300.151646,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.259501,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000867
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:52:06.550379",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:52:06.550348",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.00092,
+            "interval": 30.0,
+            "next_run_in": 29.99908
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000924,
+            "interval": 60.0,
+            "next_run_in": 59.999076
+          },
+          "health_check": {
+            "last_run_ago": 300.135413,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.293726,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000938
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:52:49.975675",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:52:49.975642",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.002063,
+            "interval": 30.0,
+            "next_run_in": 29.997937
+          },
+          "memory_sync": {
+            "last_run_ago": 0.002069,
+            "interval": 60.0,
+            "next_run_in": 59.997931
+          },
+          "health_check": {
+            "last_run_ago": 300.13553,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.135532,
+            "interval": 600.0,
+            "next_run_in": 299.864468
+          }
+        },
+        "system_uptime": 0.002081
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:56:26.885378",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:56:26.885348",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000764,
+            "interval": 30.0,
+            "next_run_in": 29.999236
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000769,
+            "interval": 60.0,
+            "next_run_in": 59.999231
+          },
+          "health_check": {
+            "last_run_ago": 300.144489,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.144491,
+            "interval": 600.0,
+            "next_run_in": 299.855509
+          }
+        },
+        "system_uptime": 0.000778
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:57:06.703166",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:57:06.703137",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.0009,
+            "interval": 30.0,
+            "next_run_in": 29.9991
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000905,
+            "interval": 60.0,
+            "next_run_in": 59.999095
+          },
+          "health_check": {
+            "last_run_ago": 300.153714,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.153716,
+            "interval": 600.0,
+            "next_run_in": 299.846284
+          }
+        },
+        "system_uptime": 0.000914
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:57:12.328957",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:57:12.326796",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.010939,
+            "interval": 30.0,
+            "next_run_in": 29.989061
+          },
+          "memory_sync": {
+            "last_run_ago": 0.010947,
+            "interval": 60.0,
+            "next_run_in": 59.989053
+          }
+        },
+        "system_uptime": 0.010942
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T02:57:50.135060",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T02:57:50.135028",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.002652,
+            "interval": 30.0,
+            "next_run_in": 29.997348
+          },
+          "memory_sync": {
+            "last_run_ago": 0.002657,
+            "interval": 60.0,
+            "next_run_in": 59.997343
+          },
+          "health_check": {
+            "last_run_ago": 300.161457,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.294917,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.002677
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:01:26.996674",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:01:26.996652",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000605,
+            "interval": 30.0,
+            "next_run_in": 29.999395
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000608,
+            "interval": 60.0,
+            "next_run_in": 59.999392
+          },
+          "health_check": {
+            "last_run_ago": 300.11207,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.25579,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000621
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:02:06.855631",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:02:06.855601",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000893,
+            "interval": 30.0,
+            "next_run_in": 29.999107
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000898,
+            "interval": 60.0,
+            "next_run_in": 59.999102
+          },
+          "health_check": {
+            "last_run_ago": 300.153372,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.306182,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.00091
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:02:50.264574",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:02:50.264548",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.00083,
+            "interval": 30.0,
+            "next_run_in": 29.99917
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000833,
+            "interval": 60.0,
+            "next_run_in": 59.999167
+          },
+          "health_check": {
+            "last_run_ago": 300.132174,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.132177,
+            "interval": 600.0,
+            "next_run_in": 299.867823
+          }
+        },
+        "system_uptime": 0.000847
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:06:27.138589",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:06:27.138557",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.0011,
+            "interval": 30.0,
+            "next_run_in": 29.9989
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001105,
+            "interval": 60.0,
+            "next_run_in": 59.998895
+          },
+          "health_check": {
+            "last_run_ago": 300.142521,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.142524,
+            "interval": 600.0,
+            "next_run_in": 299.857476
+          }
+        },
+        "system_uptime": 0.001114
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:07:06.920326",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:07:06.920295",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000998,
+            "interval": 30.0,
+            "next_run_in": 29.999002
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001004,
+            "interval": 60.0,
+            "next_run_in": 59.998996
+          },
+          "health_check": {
+            "last_run_ago": 300.065596,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.065598,
+            "interval": 600.0,
+            "next_run_in": 299.934402
+          }
+        },
+        "system_uptime": 0.001014
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:07:50.411804",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:07:50.411773",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001067,
+            "interval": 30.0,
+            "next_run_in": 29.998933
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001071,
+            "interval": 60.0,
+            "next_run_in": 59.998929
+          },
+          "health_check": {
+            "last_run_ago": 300.148064,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.279406,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.001081
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:11:27.257139",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:11:27.257108",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000879,
+            "interval": 30.0,
+            "next_run_in": 29.999121
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000884,
+            "interval": 60.0,
+            "next_run_in": 59.999116
+          },
+          "health_check": {
+            "last_run_ago": 300.119655,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.261073,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000908
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:12:07.197955",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:12:07.197924",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000887,
+            "interval": 30.0,
+            "next_run_in": 29.999113
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000892,
+            "interval": 60.0,
+            "next_run_in": 59.999108
+          },
+          "health_check": {
+            "last_run_ago": 300.278634,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.343226,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000903
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:12:50.578231",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:12:50.578202",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000763,
+            "interval": 30.0,
+            "next_run_in": 29.999237
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000769,
+            "interval": 60.0,
+            "next_run_in": 59.999231
+          },
+          "health_check": {
+            "last_run_ago": 300.167502,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.167504,
+            "interval": 600.0,
+            "next_run_in": 299.832496
+          }
+        },
+        "system_uptime": 0.00078
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:16:27.405153",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:16:27.405119",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001959,
+            "interval": 30.0,
+            "next_run_in": 29.998041
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001965,
+            "interval": 60.0,
+            "next_run_in": 59.998035
+          },
+          "health_check": {
+            "last_run_ago": 300.1489,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.148902,
+            "interval": 600.0,
+            "next_run_in": 299.851098
+          }
+        },
+        "system_uptime": 0.001976
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:17:07.365921",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:17:07.365874",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001478,
+            "interval": 30.0,
+            "next_run_in": 29.998522
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001483,
+            "interval": 60.0,
+            "next_run_in": 59.998517
+          },
+          "health_check": {
+            "last_run_ago": 300.168842,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 300.168845,
+            "interval": 600.0,
+            "next_run_in": 299.831155
+          }
+        },
+        "system_uptime": 0.001596
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:17:50.749130",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:17:50.749098",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.001031,
+            "interval": 30.0,
+            "next_run_in": 29.998969
+          },
+          "memory_sync": {
+            "last_run_ago": 0.001036,
+            "interval": 60.0,
+            "next_run_in": 59.998964
+          },
+          "health_check": {
+            "last_run_ago": 300.171668,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.338402,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.001047
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:21:27.555813",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:21:27.555783",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000922,
+            "interval": 30.0,
+            "next_run_in": 29.999078
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000926,
+            "interval": 60.0,
+            "next_run_in": 59.999074
+          },
+          "health_check": {
+            "last_run_ago": 300.152628,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.299563,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000939
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T03:22:07.508262",
+      "event_type": "health_check",
+      "data": {
+        "timestamp": "2026-01-24T03:22:07.508233",
+        "heartbeat_running": true,
+        "tick_interval": 5.0,
+        "tasks_status": {
+          "entropy_management": {
+            "last_run_ago": 0.000916,
+            "interval": 30.0,
+            "next_run_in": 29.999084
+          },
+          "memory_sync": {
+            "last_run_ago": 0.000921,
+            "interval": 60.0,
+            "next_run_in": 59.999079
+          },
+          "health_check": {
+            "last_run_ago": 300.143843,
+            "interval": 300.0,
+            "next_run_in": 0
+          },
+          "dream_trigger": {
+            "last_run_ago": 600.311203,
+            "interval": 600.0,
+            "next_run_in": 0
+          }
+        },
+        "system_uptime": 0.000934
+      },
+      "resonance": 1.0
+    },
+    {
+      "timestamp": "2026-01-24T04:30:21.063394",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T04:30:21.063384",
+        "expression": "status",
+        "tokens": null,
+        "resonance": 0.0,
+        "mode": "normal"
+      },
+      "resonance": 0.0
+    },
+    {
+      "timestamp": "2026-01-24T04:32:05.581795",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T04:32:05.581780",
+        "expression": "help",
+        "tokens": null,
+        "resonance": 0.0,
+        "mode": "contemplative"
+      },
+      "resonance": 0.0
+    },
+    {
+      "timestamp": "2026-01-24T04:54:30.689074",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T04:54:30.689059",
+        "expression": "+1 & -1",
+        "tokens": null,
+        "resonance": -0.5,
+        "mode": "normal"
+      },
+      "resonance": -0.5
+    },
+    {
+      "timestamp": "2026-01-24T05:05:37.321844",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T05:05:37.321835",
+        "expression": "help",
+        "tokens": null,
+        "resonance": 0.05,
+        "mode": "normal"
+      },
+      "resonance": 0.05
+    },
+    {
+      "timestamp": "2026-01-24T05:10:24.511995",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T05:10:24.511976",
+        "expression": "+1 & -1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "normal"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T05:11:16.315625",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T05:11:16.315611",
+        "expression": "+1 & -1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "normal"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T05:11:45.713193",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T05:11:45.713181",
+        "expression": "+2 | -1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "normal"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T05:24:44.692431",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T05:24:44.692415",
+        "expression": "help",
+        "tokens": null,
+        "resonance": 0.05,
+        "mode": "normal"
+      },
+      "resonance": 0.05
+    },
+    {
+      "timestamp": "2026-01-24T05:25:11.268836",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T05:25:11.268818",
+        "expression": "+1 & -1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "contemplative"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T06:05:26.369669",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T06:05:26.369655",
+        "expression": "+1 & -1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "normal"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T06:05:27.732099",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T06:05:27.732081",
+        "expression": "+2 | 0.",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "contemplative"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T06:05:28.762328",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T06:05:28.762316",
+        "expression": "\u00d8 ^ +1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "contemplative"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T06:31:53.479179",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T06:31:53.479165",
+        "expression": "+1 & -1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "normal"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T06:31:54.879113",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T06:31:54.879097",
+        "expression": "+2 | 0.",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "contemplative"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T06:38:19.040762",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T06:38:19.040750",
+        "expression": "help",
+        "tokens": null,
+        "resonance": 0.05,
+        "mode": "normal"
+      },
+      "resonance": 0.05
+    },
+    {
+      "timestamp": "2026-01-24T16:46:56.951404",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T16:46:56.951387",
+        "expression": "+1 & -1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "normal"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T16:46:57.178144",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T16:46:57.178113",
+        "expression": "+2 | 0.",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "contemplative"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T16:46:57.266995",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T16:46:57.266982",
+        "expression": "+1 ^ -1",
+        "tokens": null,
+        "resonance": 0.1,
+        "mode": "contemplative"
+      },
+      "resonance": 0.1
+    },
+    {
+      "timestamp": "2026-01-24T16:46:57.378270",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T16:46:57.378256",
+        "expression": "recall 3",
+        "tokens": null,
+        "resonance": 0.05,
+        "mode": "contemplative"
+      },
+      "resonance": 0.05
+    },
+    {
+      "timestamp": "2026-01-24T17:06:20.688597",
+      "event_type": "dialogue",
+      "data": {
+        "timestamp": "2026-01-24T17:06:20.688584",
+        "expression": "Grok Genesis",
+        "tokens": null,
+        "resonance": 0.05,
+        "mode": "normal"
+      },
+      "resonance": 0.05
+    }
+  ],
+  "snapshots": [],
+  "knowledge": []
+}

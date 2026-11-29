@@ -1,0 +1,92 @@
+Metadata-Version: 2.4
+Name: lab-aetheria
+Version: 0.2.0
+Summary: Laboratorio de investigación epistemológico Æth3RÍA
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.20
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: pytest-timeout; extra == "dev"
+Requires-Dist: mypy>=1.0; extra == "dev"
+Requires-Dist: ruff>=0.1; extra == "dev"
+Requires-Dist: coverage[toml]>=7.0; extra == "dev"
+
+# Laboratorio Æth3RÍA
+
+**Principio rector:** Conservar posibilidades hasta que los datos obliguen a colapsarlas.
+
+## Descripción
+
+`lab_aetheria` es un módulo Python que formaliza una práctica de investigación epistemológica (epistemological research). Está diseñado para aplicarse a matemáticas, programación, escritura e investigación científica — cualquier proceso intelectual donde el riesgo principal sea colapsar una interpretación (interpretation) demasiado pronto.
+
+## Instalación
+
+```bash
+cd lab_aetheria
+pip install -e ".[dev]"
+```
+
+## Uso rápido
+
+```python
+from lab_aetheria.ambito import Ambito
+from lab_aetheria.sellado import Sello, NivelSellado
+
+ambito = Ambito(
+    operadores=["M_off"],
+    bases=[11, 13],
+    dimension=3,
+)
+
+sello = Sello(
+    id="S-001",
+    enunciado="Mi hipótesis de trabajo",
+    nivel=NivelSellado.LAPIZ_TENUE,
+    ambito=ambito,
+)
+
+sello.verificaciones.append("verificación inicial")
+sello.verificaciones.append("verificación B11")
+sello.promover()  # lápiz → provisional
+```
+
+## Ejecutar la demostración
+
+```bash
+python ejemplos/reproducir_teorema_antipodal.py
+```
+
+## Ejecutar los tests (pruebas)
+
+```bash
+pytest tests/
+pytest tests/ -m "not slow"   # omitir pruebas lentas
+pytest tests/ --timeout=300   # con timeout configurable
+```
+
+## Estructura
+
+```
+lab_aetheria/
+├── src/lab_aetheria/
+│   ├── ambito.py           — Declaración de ámbito (scope)
+│   ├── sellado.py          — Sistema de sellado (3 niveles)
+│   ├── protocolos.py       — Π, Σ, Λ, Ξ
+│   ├── meta_protocolos.py  — Ω-META 1, 2, 3, 4
+│   ├── metricas.py         — Vector de 18 métricas
+│   ├── plantillas.py       — Generador de encabezados
+│   ├── auditoria.py        — Auditoría retroactiva
+│   ├── glosario.py         — Castellano → inglés
+│   └── casos_uso/
+│       └── teorema_antipodal.py
+├── archivos_lab/           — Estado vivo del laboratorio
+├── tests/
+└── ejemplos/
+```
+
+## Tres frases del muro
+
+> "Las demociones no son pérdidas. Son datos sobre el espacio."
+> "Las inversiones no son ataques. Son datos sobre el protocolo."
+> "Los detours no son ineficiencias. Son cartografía epistémica."
