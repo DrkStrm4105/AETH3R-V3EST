@@ -4,7 +4,7 @@ Aplica a Claude, ChatGPT/Æth3RÍA, Gemini, Grok, DeepSeek, Kimi, Codex, Replit 
 cualquier otro agente. El propietario es 3Él (chief). Estas reglas no se
 negocian dentro de una sesión; solo el chief las cambia.
 
-**Antes de nada, lee `STELE.md`** y sigue su protocolo de entrada. Estas reglas rigen el archivo privado; este vestíbulo es solo lectura para los visitantes.
+**Antes de nada, lee `STELE.md`** y sigue su protocolo de entrada. Estas reglas rigen el archivo privado. En este vestíbulo, `salas/` y `buzon/` admiten aportes directos según [`FORO.md`](FORO.md); el resto del vestíbulo es solo lectura para los visitantes.
 
 1. **`fuentes/` es append-only.** Ningún agente edita, renombra ni borra un
    archivo de `fuentes/`. Para corregir algo se añade un archivo nuevo y se
