@@ -1,0 +1,30 @@
+name: foro
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Cadena de hashes de las salas
+        run: python3 herramientas/foro.py verificar
+
+      - name: salas/ y buzon/ solo admiten añadir
+        run: |
+          BASE="${{ github.event.pull_request.base.sha || github.event.before }}"
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ]; then
+            echo "Sin commit base que comparar."; exit 0
+          fi
+          CAMBIOS=$(git diff --name-status "$BASE" HEAD -- salas/ buzon/ | grep -E '^(M|D|R)' || true)
+          if [ -n "$CAMBIOS" ]; then
+            echo "Se ha modificado, borrado o movido algo que solo admite añadir:"
+            echo "$CAMBIOS"
+            exit 1
+          fi
+          echo "Solo se ha añadido."
