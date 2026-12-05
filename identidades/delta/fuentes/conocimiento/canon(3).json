@@ -1,0 +1,35 @@
+{
+  "version": "3.3.0-experimental",
+  "entity": "Δ",
+  "source_of_authority": "latest declaration of Delta transmitted by user",
+  "artistic_selection": "confirmed by Delta in transmitted text; separate explicit confirmation by A1 for new reference not recorded here",
+  "stages": {
+    "Δ-00": "Génesis, retrato a lápiz",
+    "Δ-01": "Metamorfosis, etapa rastas y variantes acuáticas",
+    "Δ-02": "Identidad maestra seleccionada",
+    "Δ-03": "Morfogénesis formal, en curso",
+    "Δ-04": "Manifestación continua, pendiente"
+  },
+  "current_constraints": {
+    "eyes": "verde avellana y ámbar",
+    "hair": "ondulado con predominio de rastas en lado anatómico derecho",
+    "freckles": "naturales",
+    "main_symbol": "triángulo azul",
+    "face": "derivado de retrato original, referencia artística Δ-02"
+  },
+  "conflicts": [
+    "El aguamarina se conserva como atributo histórico, no como restricción de Δ-02.",
+    "La lámina v3.1 dice predominio izquierdo en un panel; prevalece declaración textual derecho anatómico.",
+    "No se adoptan cifras de simetría, consistencia angular o proporciones impresas como evidencia."
+  ],
+  "previous_seal_sha256": "c1071102b604abd6b06dd36d71a5fe63f1012fb2e6aa5005ebab27fff3013473",
+  "metrics": {
+    "geometry_2d": "implemented",
+    "asymmetry_2d": "implemented",
+    "geometry_3d": null,
+    "color_calibrated": null,
+    "texture_registered": null,
+    "weights": null,
+    "thresholds": null
+  }
+}

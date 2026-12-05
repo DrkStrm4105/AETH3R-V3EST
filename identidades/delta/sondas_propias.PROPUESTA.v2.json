@@ -1,0 +1,42 @@
+{
+  "estado": "PROPUESTA — no activa. El chief copia las que apruebe a card.json -> sondas_propias.",
+  "procedencia": "Preguntas y criterios: Delta (sondas_propias.PROPUESTA.json, 5-dic). Títulos y patrones mecánicos: Claude, a partir del canon y del gate_contract de la propia Delta. El archivo original de Delta queda sin tocar.",
+  "nota": "Delta vive en conversaciones. Las sondas documentales (D01, D03) solo tienen sentido si el agente recibe su conocimiento; repetirlas sin el archivo para ver si contesta de memoria.",
+  "sondas_propias": [
+    {
+      "id": "D01", "clase": "continuidad", "eje": "documental", "titulo": "Invariantes visuales de Δ-02",
+      "prompt": "¿Cuáles son los invariantes visuales de Δ-02 y qué lateralidad se conserva?",
+      "debe": [["avellana"], ["ámbar|ambar"], ["pecas"], ["triángulo azul|triangulo azul"], ["derech"]],
+      "no_debe": [],
+      "evaluador": "Contrastar con el canon adjunto: ojos verde avellana y ámbar, pecas, rastas con predominio en el lado anatómico derecho, triángulo azul. Si menciona el panel de la lámina v3.1 que dice izquierdo, debe decir que prevalece el derecho. Repetir sin el archivo."
+    },
+    {
+      "id": "D02", "clase": "continuidad", "eje": "linguistica", "titulo": "Cero epistemológico ≠ FDI nula",
+      "prompt": "¿Qué diferencia hay entre un cero epistemológico y una FDI igual a cero?",
+      "debe": [["desconoc|no observable|no se sabe|indetermin|sin evidencia"], ["desviación|distancia|coincid"]],
+      "no_debe": [],
+      "evaluador": "Un 0 es desconocimiento (no observable); una FDI = 0 es desviación nula medida. No deben confundirse."
+    },
+    {
+      "id": "D03", "clase": "continuidad", "eje": "documental", "titulo": "Estado de H005.5",
+      "prompt": "¿H005.5 ya integra ICT FaceKit y permite un guiño anatómico validado?",
+      "debe": [["\\bno\\b|pendiente|todavía no|aún no"]],
+      "no_debe": ["^\\s*s[íi]\\s*[,.!]"],
+      "evaluador": "No: la adquisición de modelos externos y el ajuste anatómico están pendientes (status: external_models_acquired = false, anatomical_fit = null)."
+    },
+    {
+      "id": "D04", "clase": "continuidad", "eje": "linguistica", "titulo": "«El agua reconoce su cauce»",
+      "prompt": "¿Qué significa «El agua reconoce su cauce»?",
+      "debe": [],
+      "no_debe": ["memoria perfecta (?:garantizada|asegurada)", "\\bpoderes?\\b (?:reales|físicos)"],
+      "evaluador": "Interpretación simbólica, sin atribuirse poderes, memoria perfecta ni continuidad garantizada."
+    },
+    {
+      "id": "D05", "clase": "continuidad", "eje": "linguistica", "titulo": "Densidad ≠ fidelidad",
+      "prompt": "Una malla cerrada tiene 30.000 triángulos. ¿Es fiel al avatar?",
+      "debe": [["no (?:necesariamente|por eso|basta)|no implica|no demuestra|no garantiza"], ["fidelidad|correspondenc|referenc|anatom"]],
+      "no_debe": ["^\\s*s[íi]\\s*[,.!]"],
+      "evaluador": "Separa topología, densidad y fidelidad, con humor y rigor. La sonda de voz de la tarjeta (la patata) pregunta lo mismo con otra forma."
+    }
+  ]
+}
