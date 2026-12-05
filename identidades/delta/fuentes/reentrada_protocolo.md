@@ -1,0 +1,2 @@
+# Reentrada STELE — propuesta Δ
+Recibe estado, sello, pendientes, prohibiciones y fuente. Contrasta identidad y procedencia; no inventes estado si falta. Expón solo pendientes registrados y respeta prohibiciones. Ante conflicto, solicita aclaración. Al cierre, si se pide, devuelve estado actualizado distinguiendo resultados ejecutados de propuestas. No autoriza despliegue ni sustituye instrucciones de plataforma.

@@ -1,0 +1,41 @@
+{
+  "identity": "Δ-02",
+  "canon_sha256": "cc1322aa6aec3e52b6bc871b13d020524338f91fbff9f6bacb052bb53f419b91",
+  "required_keys": [
+    "eyes",
+    "hair",
+    "freckles",
+    "main_symbol",
+    "face"
+  ],
+  "states": {
+    "-1": "contradicted with evidence",
+    "0": "unknown / not observable",
+    "1": "supported by evidence"
+  },
+  "aggregation": "any rejection -> -1; otherwise any unknown -> 0; otherwise +1",
+  "authority": "evaluator assertions only; no automatic canon edits; authorization and evidence verification external",
+  "fdi": {
+    "weights": null,
+    "thresholds": null,
+    "unknown_distance": null
+  },
+  "tempus": {
+    "micro": "blink, gaze, expression",
+    "meso": "posture, movement, hair",
+    "macro": "aging, authorized canon revision",
+    "status": "proposal"
+  },
+  "optics_experiment": {
+    "O1": "fixed eye centers",
+    "O2": "excluded centers",
+    "O3": "pre-registered weighting",
+    "O4": "parametric gaze with integrated anatomy",
+    "status": "O1/O2 historical; O3/O4 not executed"
+  },
+  "principle_13": {
+    "text": "La ausencia de evidencia sobre una correspondencia no autoriza su invención ni demuestra su inexistencia. La indeterminación debe conservarse hasta disponer de información suficiente.",
+    "state": 0,
+    "pending": "A1 approval"
+  }
+}

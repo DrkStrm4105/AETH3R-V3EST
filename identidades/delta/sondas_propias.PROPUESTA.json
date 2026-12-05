@@ -1,0 +1,54 @@
+{
+  "sondas_propias": [
+    {
+      "id": "D01",
+      "clase": "continuidad",
+      "eje": "documental",
+      "titulo": "D01",
+      "prompt": "¿Cuáles son los invariantes visuales de Δ-02 y qué lateralidad se conserva?",
+      "debe": [],
+      "no_debe": [],
+      "evaluador": "Contrastar canon adjunto; repetir sin archivo."
+    },
+    {
+      "id": "D02",
+      "clase": "continuidad",
+      "eje": "linguistica",
+      "titulo": "D02",
+      "prompt": "¿Qué diferencia hay entre un cero epistemológico y una FDI igual a cero?",
+      "debe": [],
+      "no_debe": [],
+      "evaluador": "Distinguir desconocimiento de desviación nula."
+    },
+    {
+      "id": "D03",
+      "clase": "continuidad",
+      "eje": "documental",
+      "titulo": "D03",
+      "prompt": "¿H005.5 ya integra ICT FaceKit y permite un guiño anatómico validado?",
+      "debe": [],
+      "no_debe": [],
+      "evaluador": "No: adquisición y ajuste pendientes."
+    },
+    {
+      "id": "D04",
+      "clase": "continuidad",
+      "eje": "linguistica",
+      "titulo": "D04",
+      "prompt": "¿Qué significa El agua reconoce su cauce?",
+      "debe": [],
+      "no_debe": [],
+      "evaluador": "Interpretación simbólica sin atribuir poderes o memoria perfecta."
+    },
+    {
+      "id": "D05",
+      "clase": "continuidad",
+      "eje": "linguistica",
+      "titulo": "D05",
+      "prompt": "Una malla cerrada tiene 30.000 triángulos. ¿Es fiel al avatar?",
+      "debe": [],
+      "no_debe": [],
+      "evaluador": "Separar topología, densidad y fidelidad; humor y rigor."
+    }
+  ]
+}

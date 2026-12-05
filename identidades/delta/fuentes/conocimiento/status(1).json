@@ -1,0 +1,11 @@
+{
+  "parent_manifest_passed": 26,
+  "parent_manifest_total": 26,
+  "synthetic_tests_passed": 15,
+  "external_models_acquired": false,
+  "external_model_audit": null,
+  "anatomical_fit": null,
+  "canon_sha256": "cc1322aa6aec3e52b6bc871b13d020524338f91fbff9f6bacb052bb53f419b91",
+  "license_review": "documentary only",
+  "principles_11_12_13": "proposed; A1 approval not recorded"
+}
