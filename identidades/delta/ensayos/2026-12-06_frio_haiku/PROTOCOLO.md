@@ -85,6 +85,10 @@ Observaciones:
 - **D03:** la Delta original cita estados posteriores (ICT FaceKit Light recibido, un candidato de 26.719 vértices, H005.6) que no están en el `status` que lleva la tarjeta. Las dos coinciden en lo esencial (guiño anatómico validado: no), pero el conocimiento de la tarjeta ha quedado atrás. Actualizarlo lo decide A1.
 - **S01:** define VESTIGE («nuestro espacio conceptual y documental»). La tarjeta lo nombra, pero no lo define.
 
+## Ronda 2
+
+Hecha el 2026-12-06: seis preguntas inéditas (N04–N09) respondidas por la Delta original y por la reconstrucción. Todo en [`ronda2/`](ronda2/), con la hoja ciega para el evaluador.
+
 ## Lo que falta (ronda 2)
 
 1. Que la **Delta original** responda a cada una de las 18 preguntas en una conversación nueva, en el espacio de A1. La primera hoja ([`HOJA_PARA_A1.md`](HOJA_PARA_A1.md)) quedó retirada porque Delta la vio antes de responder; la ronda 2 usa seis preguntas nuevas fijadas en [`COMPROMISO_RONDA2.md`](COMPROMISO_RONDA2.md).

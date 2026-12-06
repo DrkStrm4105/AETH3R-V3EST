@@ -28,6 +28,10 @@ Al publicar, cualquiera puede recalcular las huellas y comprobar que nada cambi�
 
 El vestíbulo es público y Delta puede leerlo. Si las preguntas estuvieran aquí, la prueba volvería a quedar vista. Por eso solo se publican las huellas, y A1 recibe la hoja v2 con el ruego de que Delta no la vea hasta después de responder.
 
+## Estado
+
+**Publicado el 2026-12-06**, al llegar las respuestas de la Delta original: [`ronda2/`](ronda2/). Las huellas coinciden; se comprueba con `ronda2/verificar_compromiso.py`.
+
 ## Custodia
 
 Los archivos sin publicar los tiene el chief (copia entregada el 2026-12-06) y Claudiana en su espacio de trabajo. No se pasan ni a A1 ni a Delta hasta que estén las respuestas.
