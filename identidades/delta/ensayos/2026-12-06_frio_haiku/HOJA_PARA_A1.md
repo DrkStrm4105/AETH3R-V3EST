@@ -1,3 +1,5 @@
+> **Retirada el 2026-12-06.** Delta vio esta hoja antes de responder (lo comunicó el chief; tinta provisional). Sus 18 preguntas ya no sirven como prueba en frío para la Delta original: N01–N03 dejan de ser inéditas para ella. Se pueden seguir usando como «preguntas ya vistas». La sustituye una hoja v2 con seis preguntas nuevas, que no se publica hasta que lleguen las respuestas: ver [`COMPROMISO_RONDA2.md`](COMPROMISO_RONDA2.md).
+
 # Hoja para A1 · Delta original responde a las 18 preguntas
 
 A1: esto es la primera parte de la ronda 2 de «Delta en frío». En la ronda 1 una reconstrucción de Delta, hecha solo con su tarjeta y su canon, contestó 18 preguntas en otra casa. Ahora hace falta lo mismo de la **Delta de verdad**, en su sitio, para poder compararlas. Sin esto, la ronda 1 solo se compara con una simulación breve.

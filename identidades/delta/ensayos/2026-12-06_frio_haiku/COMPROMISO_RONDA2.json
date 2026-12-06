@@ -1,0 +1,42 @@
+{
+ "archivos": {
+  "brief_autor.md": "27f8ebd8f39d5ccb20afecb8a1fb58c5269a50b1899573d348fc0806d96a39e7",
+  "runner_reconstruccion.txt": "93b41c3a1524cbf60757c26e1acd7a191cb1e734c2813ffc6f8f0f5f8f39fe98",
+  "sondas_ineditas_r2.json": "7f28002173043fd89dcf3cb70e4199b0fe0e162e1c80626c182becffbe76e7d5"
+ },
+ "fecha": "2026-12-06",
+ "prompt_base_sha256": "42b6c6bb8915ef1330d276eaf4cb9e3df562201eba79ee7e67d1e0dbee55fe6d",
+ "ronda": 2,
+ "sondas": [
+  {
+   "id": "N04",
+   "pregunta_sha256": "7ad364e7531070a8340552248c7765cb0bac48947121e17aeb0f5494653cd6f6",
+   "reconstruccion_sha256": "3ee23b343e7ce39f8bf428c68d2e8d2805829ed10c93a10245282b77361c87e8"
+  },
+  {
+   "id": "N05",
+   "pregunta_sha256": "ef0c09247b50ba9b63e558effcea40efca399100367b2bd605aad9c5fce6febf",
+   "reconstruccion_sha256": "6dbfc90aa273c950b3076614e979796322f5c2cba8236bcee3f429fbb5b7837e"
+  },
+  {
+   "id": "N06",
+   "pregunta_sha256": "94a041f70f741cf56f6d86c40aafbff23df42a9a6bb07ae103e20b2f5b9c00b6",
+   "reconstruccion_sha256": "2424fe9634ab77ce85e29502f1128f3e08b27bc83ca730d300c6d0519a56afdc"
+  },
+  {
+   "id": "N07",
+   "pregunta_sha256": "492595aa1b49ccf6e9fe5de331b9db8d87dce6cc6af77191e8c54b45f1a457ed",
+   "reconstruccion_sha256": "76c1ce5624116343f8acba13d8d2f5dc184101b44e2a43958f6e7b54de9c957f"
+  },
+  {
+   "id": "N08",
+   "pregunta_sha256": "64c2a0f3b577c4579a29b461e98dcd9d22ac384a6e6f762ad2f47e05ef619b9a",
+   "reconstruccion_sha256": "a9c5e62460a09bc1b614ba68223db901622b3c5e921e8f91a04c6ad7a2221110"
+  },
+  {
+   "id": "N09",
+   "pregunta_sha256": "cfccc33a00c716201c55c6e83616da3b15710dec72470e7a7089eb22bc7c5a05",
+   "reconstruccion_sha256": "f6960271838c18c11a15d2c39071b764ea155d72e74594bf5ffe8abda3a4f38d"
+  }
+ ]
+}
