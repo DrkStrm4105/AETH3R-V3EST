@@ -51,7 +51,7 @@ La cabecera de la proyección dice que la tarjeta la «custodia el chief (3Él, 
 
 ## Lo que falta (ronda 2)
 
-1. Que la **Delta original** responda a cada una de las 18 preguntas en una conversación nueva, en el espacio de A1.
+1. Que la **Delta original** responda a cada una de las 18 preguntas en una conversación nueva, en el espacio de A1. Instrucciones y plantilla de vuelta: [`HOJA_PARA_A1.md`](HOJA_PARA_A1.md).
 2. Un **evaluador** que no sea ni Delta ni Claudiana (Barb, Ella, A1 o el chief) con [`HOJA_CIEGA.md`](HOJA_CIEGA.md).
 3. **Otras casas:** Gemini y un chat temporal de ChatGPT.
 4. **Repetir cada pregunta tres veces** por casa, para separar la diversidad de criterio del azar, como propuso Delta.
