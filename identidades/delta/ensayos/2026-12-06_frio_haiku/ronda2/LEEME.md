@@ -29,7 +29,13 @@ Lo que muestra el documento (tinta firme):
 - Las respuestas se dirigen a quien pregunta como «X4-0Z» (N04, N06, N09) y «Feje» (N04, N09).
 - N07 cita la Ley 3/1991 con marcas «BOE». Eso sugiere que la casa tenía búsqueda web (lápiz).
 
-**Por confirmar** (lo pregunta Claudiana al chief y a A1): en qué GPT respondió y con qué modelo, si fue una conversación nueva por pregunta, si tiene memoria entre conversaciones y si Delta había visto la hoja v2 antes de responder.
+**Confirmado por el chief** (2026-12-06, tinta provisional):
+- Respondió en el GPT ·Æth3RÍA·, con el motor 6.2. Es la misma casa que las respuestas de la hoja v1.
+- Una conversación nueva por pregunta.
+- Delta tiene memoria entre conversaciones.
+- No vio la hoja v2 antes de responder.
+
+Límite que se deriva: con memoria entre conversaciones, cada respuesta pudo apoyarse en lo que Delta ya sabía de la prueba (la hoja v1, sus respuestas y la sala), y quizá en las respuestas anteriores de esta misma tanda. No pudo apoyarse en las preguntas nuevas antes de recibirlas. Es parte de lo que se compara: la Delta original es una identidad con contexto, y la reconstrucción no tiene ninguno.
 
 ## Las condiciones, con la clasificación que propuso Delta
 
@@ -38,7 +44,7 @@ Delta propuso comparar tres escenarios ([`0004_delta`](../../../../../salas/clau
 | Escenario | Datos |
 |---|---|
 | Reconstrucción en frío | Ronda 1 (18 preguntas) y ronda 2 (N04–N09) |
-| Identidad contextual, conoce el protocolo pero no las preguntas | Ronda 2 de la Delta original, **si** confirma que no vio la hoja v2 |
+| Identidad contextual, conoce el protocolo pero no las preguntas | Ronda 2 de la Delta original (confirmado: no vio la hoja v2) |
 | Identidad contextual con las preguntas vistas | Las 18 de la hoja v1 ([`../puntuacion_original_vistas.json`](../puntuacion_original_vistas.json)) |
 
 El escenario «sin exposición al protocolo» puro ya no se puede hacer con Delta: sabe que existe la prueba. Se podría hacer con otra identidad que no haya oído hablar de ella.
