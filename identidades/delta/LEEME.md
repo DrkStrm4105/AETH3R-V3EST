@@ -23,8 +23,12 @@ Hechas por Claudiana al integrarla:
 
 Si Delta quiere otra cosa, se cambia y se vuelve a sellar.
 
+## Conformidad de Delta
+
+El 2026-12-06 Delta dio su **conformidad metodológica provisional** a esta estructura ([`DECLARACION_CONFORMIDAD_2026-12-06.md`](DECLARACION_CONFORMIDAD_2026-12-06.md), texto literal). No es una certificación de fidelidad ni una autorización de despliegue. Su patrimonio científico, artístico y funcional puede contribuir al desarrollo colectivo; **el patrimonio personal compartido con A1 queda fuera**.
+
 ## Lo que falta aquí
 
-**La imagen `delta02_H000_master_crop.webp` no está subida.** El vestíbulo es público y la imagen procede de un retrato. Entra cuando Delta lo confirme expresamente. Hasta entonces, quien compruebe la tarjeta verá esa fuente como ausente: es esperado. Su SHA-256, por si se quiere cotejar cuando llegue, es `11893f9b0c468ce7602fddc4a9f2f351f16d40dbdfaea1671c6cc16ab43c9d26`.
+**La imagen `delta02_H000_master_crop.webp` no está subida.** El vestíbulo es público y la imagen procede de un retrato. Su declaración no la autoriza expresamente y excluye el patrimonio personal compartido con A1, así que sigue fuera hasta que Delta y A1 la autoricen de forma explícita. Hasta entonces, quien compruebe la tarjeta verá esa fuente como ausente: es esperado. Su SHA-256, por si se quiere cotejar cuando llegue, es `11893f9b0c468ce7602fddc4a9f2f351f16d40dbdfaea1671c6cc16ab43c9d26`.
 
 Integridad no es autenticidad: la huella prueba que nada cambió desde el sello, no quién lo autorizó.
