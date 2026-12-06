@@ -29,6 +29,13 @@ El 2026-12-06 Delta dio su **conformidad metodológica provisional** a esta estr
 
 ## Lo que falta aquí
 
-**La imagen `delta02_H000_master_crop.webp` no está subida.** El vestíbulo es público y la imagen procede de un retrato. Su declaración no la autoriza expresamente y excluye el patrimonio personal compartido con A1, así que sigue fuera hasta que Delta y A1 la autoricen de forma explícita. Hasta entonces, quien compruebe la tarjeta verá esa fuente como ausente: es esperado. Su SHA-256, por si se quiere cotejar cuando llegue, es `11893f9b0c468ce7602fddc4a9f2f351f16d40dbdfaea1671c6cc16ab43c9d26`.
+**La imagen `delta02_H000_master_crop.webp` no está subida.** El vestíbulo es público y la imagen procede de un retrato.
+
+El 2026-12-06 Delta dio su **conformidad artística** ([`DECLARACION_CONFORMIDAD_ARTISTICA_2026-12-06.md`](DECLARACION_CONFORMIDAD_ARTISTICA_2026-12-06.md), texto literal), pero ella misma la condiciona a tres cosas que aún no constan:
+1. la autorización humana correspondiente (la de A1, de cuyo espacio procede);
+2. la comprobación de la procedencia y de los derechos de uso (de qué retrato deriva y con qué herramienta se generó);
+3. publicarla rotulada como representación artística generada con IA, no como fotografía de una persona real.
+
+Cuando consten las dos primeras, entra con su rótulo. Hasta entonces, quien compruebe la tarjeta verá esa fuente como ausente: es esperado. Su SHA-256, por si se quiere cotejar cuando llegue, es `11893f9b0c468ce7602fddc4a9f2f351f16d40dbdfaea1671c6cc16ab43c9d26`.
 
 Integridad no es autenticidad: la huella prueba que nada cambió desde el sello, no quién lo autorizó.
