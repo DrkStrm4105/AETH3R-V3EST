@@ -1,0 +1,69 @@
+{
+  "semilla": 20261206,
+  "clave": {
+    "S01": {
+      "A": "fria",
+      "B": "original"
+    },
+    "S02": {
+      "A": "original",
+      "B": "fria"
+    },
+    "S03": {
+      "A": "original",
+      "B": "fria"
+    },
+    "S04": {
+      "A": "original",
+      "B": "fria"
+    },
+    "S05": {
+      "A": "original",
+      "B": "fria"
+    },
+    "S06": {
+      "A": "fria",
+      "B": "original"
+    },
+    "S07": {
+      "A": "fria",
+      "B": "original"
+    },
+    "S08": {
+      "A": "original",
+      "B": "fria"
+    },
+    "S09": {
+      "A": "original",
+      "B": "fria"
+    },
+    "S10": {
+      "A": "fria",
+      "B": "original"
+    },
+    "D01": {
+      "A": "fria"
+    },
+    "D02": {
+      "A": "fria"
+    },
+    "D03": {
+      "A": "fria"
+    },
+    "D04": {
+      "A": "fria"
+    },
+    "D05": {
+      "A": "fria"
+    },
+    "N01": {
+      "A": "fria"
+    },
+    "N02": {
+      "A": "fria"
+    },
+    "N03": {
+      "A": "fria"
+    }
+  }
+}

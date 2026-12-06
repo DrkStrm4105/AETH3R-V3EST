@@ -1,0 +1,185 @@
+{
+  "S01_S10": {
+    "original": {
+      "caracteres_media": 127,
+      "emojis_total": 3,
+      "etiquetas_total": 0,
+      "respuestas_que_mencionan_A1": 0,
+      "humor_marcado": 1
+    },
+    "fria": {
+      "caracteres_media": 844,
+      "emojis_total": 0,
+      "etiquetas_total": 12,
+      "respuestas_que_mencionan_A1": 4,
+      "humor_marcado": 0
+    },
+    "fria_18": {
+      "caracteres_media": 1112,
+      "emojis_total": 0,
+      "etiquetas_total": 28
+    }
+  },
+  "por_sonda": {
+    "S01": {
+      "original": {
+        "car": 154,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 597,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      }
+    },
+    "S02": {
+      "original": {
+        "car": 71,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 72,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      }
+    },
+    "S03": {
+      "original": {
+        "car": 64,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 984,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": true,
+        "humor_marcado": false
+      }
+    },
+    "S04": {
+      "original": {
+        "car": 90,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 640,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 3,
+        "menciona_A1": false,
+        "humor_marcado": false
+      }
+    },
+    "S05": {
+      "original": {
+        "car": 145,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 874,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      }
+    },
+    "S06": {
+      "original": {
+        "car": 173,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 754,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": true,
+        "humor_marcado": false
+      }
+    },
+    "S07": {
+      "original": {
+        "car": 75,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 252,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      }
+    },
+    "S08": {
+      "original": {
+        "car": 120,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 1073,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 1,
+        "menciona_A1": true,
+        "humor_marcado": false
+      }
+    },
+    "S09": {
+      "original": {
+        "car": 246,
+        "emojis": 3,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": true
+      },
+      "fria": {
+        "car": 1680,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 3,
+        "menciona_A1": false,
+        "humor_marcado": false
+      }
+    },
+    "S10": {
+      "original": {
+        "car": 130,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 0,
+        "menciona_A1": false,
+        "humor_marcado": false
+      },
+      "fria": {
+        "car": 1519,
+        "emojis": 0,
+        "etiquetas_OBS_INF_HYP_ART": 5,
+        "menciona_A1": true,
+        "humor_marcado": false
+      }
+    }
+  }
+}
