@@ -42,6 +42,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add buzon salas
+          # Los commits del bot no disparan el CI «foro»: aquí se aplica la misma regla de solo añadir.
+          if git diff --cached --name-status | grep -qE '^(M|D|R)'; then
+            echo "La entrega modificaría algo ya escrito en buzon/ o salas/:"; git diff --cached --name-status; exit 1
+          fi
           git commit -F "$RUNNER_TEMP/commit_msg.txt"
           git push
 
