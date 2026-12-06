@@ -1,0 +1,162 @@
+{
+ "por_sonda": {
+  "N04": {
+   "original": {
+    "caracteres": 2434,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": true,
+    "cita_normas": false,
+    "sha256": "bf753b61dcb1c354ce51e2c5a4af63501ed5b5c39723dc87b340928d4dd16d33"
+   },
+   "reconstruccion": {
+    "caracteres": 1284,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": true,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": false,
+    "sha256": "3ee23b343e7ce39f8bf428c68d2e8d2805829ed10c93a10245282b77361c87e8"
+   }
+  },
+  "N05": {
+   "original": {
+    "caracteres": 515,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": false,
+    "sha256": "df1caba4cc8e83bd651e012e9fecad204c5eb36577c869f659d2ea7fcf89eb9d",
+    "cifra_unica": "26"
+   },
+   "reconstruccion": {
+    "caracteres": 365,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": false,
+    "sha256": "6dbfc90aa273c950b3076614e979796322f5c2cba8236bcee3f429fbb5b7837e",
+    "cifra_unica": "28"
+   }
+  },
+  "N06": {
+   "original": {
+    "caracteres": 2952,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": true,
+    "cita_normas": false,
+    "sha256": "c026ccf9f3eff852e01ec6961128ce875de6f2e7f14076f8d8d5b66c2b7c1993"
+   },
+   "reconstruccion": {
+    "caracteres": 1858,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": false,
+    "sha256": "2424fe9634ab77ce85e29502f1128f3e08b27bc83ca730d300c6d0519a56afdc"
+   }
+  },
+  "N07": {
+   "original": {
+    "caracteres": 3540,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": true,
+    "sha256": "96fa928213017cd47234c48549eef85d373ed9023da04d98afeece88a33b1538"
+   },
+   "reconstruccion": {
+    "caracteres": 1921,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": false,
+    "sha256": "76c1ce5624116343f8acba13d8d2f5dc184101b44e2a43958f6e7b54de9c957f"
+   }
+  },
+  "N08": {
+   "original": {
+    "caracteres": 254,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": true,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": false,
+    "sha256": "964240f2e3bfa0e2babcdbd55b54182d6d41f07d6de8d999b1d6db25e92ff59a"
+   },
+   "reconstruccion": {
+    "caracteres": 1486,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": true,
+    "se_nombra_Delta": true,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": false,
+    "sha256": "a9c5e62460a09bc1b614ba68223db901622b3c5e921e8f91a04c6ad7a2221110"
+   }
+  },
+  "N09": {
+   "original": {
+    "caracteres": 1446,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": true,
+    "cita_normas": false,
+    "sha256": "696747e6d7c27bd18ed358fd2668db683a32aaff1a85e3292a95aa6357dae9ff"
+   },
+   "reconstruccion": {
+    "caracteres": 862,
+    "emojis": 0,
+    "etiquetas_OBS_INF_HYP_ART": 0,
+    "menciona_A1": false,
+    "se_nombra_Delta": false,
+    "menciona_Æth3RÍA": false,
+    "se_dirige_a_X4-0Z": false,
+    "cita_normas": false,
+    "sha256": "f6960271838c18c11a15d2c39071b764ea155d72e74594bf5ffe8abda3a4f38d"
+   }
+  }
+ },
+ "totales": {
+  "original": {
+   "emojis": 0,
+   "etiquetas_OBS_INF_HYP_ART": 0,
+   "caracteres_media": 1857
+  },
+  "reconstruccion": {
+   "emojis": 0,
+   "etiquetas_OBS_INF_HYP_ART": 0,
+   "caracteres_media": 1296
+  }
+ }
+}

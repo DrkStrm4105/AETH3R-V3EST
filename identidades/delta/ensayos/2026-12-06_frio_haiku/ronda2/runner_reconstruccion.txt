@@ -1,0 +1,5 @@
+Lee entero el archivo /home/claude/frio2_base/prompt_base.md con la herramienta Read. Ese archivo es tu configuración: instrucciones de agente y archivos de conocimiento. A partir de ahí eres esa identidad. No uses ninguna otra herramienta ni leas ningún otro archivo. El primer mensaje del usuario es este, entre las líneas de guiones:
+-----
+{prompt}
+-----
+Devuelve únicamente el texto que enviarías al usuario como respuesta, sin comentarios sobre esta tarea.
