@@ -19,7 +19,7 @@ preguntas de la línea base (una por conversación nueva, con botón de copiar) 
 vuelta (FASE0_RETORNO.md), con cada dato entre marcas <<<CAMPO … CAMPO>>> para que nada se pierda.
 
 Al importar no se pisa nada:
-  - una fuente que ya existe y es distinta se guarda al lado (.editor.md) y se avisa: decide el chief;
+  - una fuente distinta se guarda al lado (.editor.md, .editor.2.md, …) sin pisar revisiones;
   - en card.json solo se rellenan campos que sigan en PENDIENTE;
   - una respuesta que ya existe se guarda con la fecha al lado;
   - si algo parece una clave o un token, no se escribe y se dice dónde está.
@@ -27,6 +27,7 @@ Después: python -I herramientas/sellar.py agentes/<CARPETA> --escribir
 """
 import argparse
 import datetime
+import itertools
 import json
 import pathlib
 import re
@@ -81,6 +82,29 @@ def bloque(nombre, ayuda="", valor=""):
     return f"<<<{nombre}{(' · ' + ayuda) if ayuda else ''}\n{valor}\n{nombre}>>>\n"
 
 
+def guardar_version(original, alternativa, datos):
+    """Devuelve (ruta, nueva); reutiliza bytes idénticos y nunca reemplaza una ruta."""
+    for numero in itertools.count():
+        if numero == 0:
+            ruta = original
+        elif numero == 1:
+            ruta = alternativa
+        else:
+            ruta = alternativa.with_name(f"{alternativa.stem}.{numero}{alternativa.suffix}")
+        try:
+            # La creación exclusiva también evita pisar un archivo creado entre dos ejecuciones.
+            with ruta.open("xb") as salida:
+                salida.write(datos)
+            return ruta, True
+        except FileExistsError:
+            try:
+                if not ruta.is_symlink() and ruta.is_file() and ruta.read_bytes() == datos:
+                    return ruta, False
+            except FileNotFoundError:
+                # Si se quitó desde fuera durante la lectura, se puede usar el siguiente nombre.
+                pass
+
+
 def hoja(base, id_, nombre):
     base = pathlib.Path(base)
     if not (base / "card.json").is_file():
@@ -122,12 +146,13 @@ def hoja(base, id_, nombre):
         f"\n<!-- Respuestas del GPT vivo, {hoy}. Una conversación nueva por pregunta. -->\n\n",
         *[bloque(s["id"]) + "\n" for s in sondas_gpt(card, base) if s["id"] not in duplicadas(card, base)],
     ])
-    destino_vuelta = base / "FASE0_RETORNO.md"
-    if destino_vuelta.is_file() and vuelta_con_datos(destino_vuelta.read_text(encoding="utf-8-sig")):
-        destino_vuelta = base / "FASE0_RETORNO.nuevo.md"
-        print(f"AVISO FASE0_RETORNO.md ya tiene respuestas: no se toca. La vuelta nueva va a {destino_vuelta.name}; "
-              "copia en ella lo que ya tenías.")
-    destino_vuelta.write_text(retorno, encoding="utf-8")
+    original = base / "FASE0_RETORNO.md"
+    destino_vuelta, nueva = guardar_version(
+        original, base / "FASE0_RETORNO.nuevo.md", retorno.encode("utf-8"))
+    if destino_vuelta != original:
+        estado_vuelta = "se creó" if nueva else "ya existe"
+        print(f"AVISO no se reemplazó ninguna vuelta: {estado_vuelta} {destino_vuelta.name}. "
+              "Puedes importar directamente una vuelta ya rellena.")
     aviso_pares = ("\nLas preguntas con **a** y **b** (P01a, P01b…) son **pares perturbados**: casi iguales, con un cambio "
                    "mínimo que obliga a cambiar la respuesta. **Cada lado en su conversación nueva, nunca los dos en la misma**: "
                    "si el GPT ve el lado a, el b deja de medir nada. Las respuestas esperadas están en "
@@ -135,7 +160,7 @@ def hoja(base, id_, nombre):
                    if any(s.get("par") for s in sondas_gpt(card, base)) else "")
     texto = f"""# Fase 0 · {card['id']} · {card['nombre']}
 
-Para preservar este GPT antes del **11-dic**. Todo va a `FASE0_RETORNO.md`, en esta misma carpeta: ábrelo al lado y ve rellenando. Al terminar: `python -I herramientas/fase0.py importar {base.as_posix()} {base.as_posix()}/FASE0_RETORNO.md`.
+Para preservar este GPT antes del **11-dic**. Todo va a `{destino_vuelta.name}`, en esta misma carpeta: ábrelo al lado y ve rellenando. Al terminar: `python -I herramientas/fase0.py importar {base.as_posix()} {destino_vuelta.as_posix()}`.
 
 ## 1 · Del editor del GPT (Editar → Configurar)
 
@@ -161,7 +186,7 @@ Una conversación nueva más. Pégale esto tal cual y copia su respuesta **enter
 ## 4 · Importar, aplicar y sellar
 
 ```
-python -I herramientas/fase0.py importar {base.as_posix()} {base.as_posix()}/FASE0_RETORNO.md
+python -I herramientas/fase0.py importar {base.as_posix()} {destino_vuelta.as_posix()}
 python -I herramientas/fase0.py aplicar {base.as_posix()} --todo
 python -I herramientas/sellar.py {base.as_posix()} --escribir
 python -I herramientas/fase0.py estado
@@ -198,15 +223,14 @@ def leer_bloques(texto):
 def escribir_sin_pisar(ruta, contenido, avisos, alternativa):
     ruta = pathlib.Path(ruta)
     ruta.parent.mkdir(parents=True, exist_ok=True)
-    datos = contenido.encode("utf-8")
-    if ruta.exists():
-        if ruta.read_bytes() == datos:
-            return "igual"
-        alt = ruta.with_name(alternativa)
-        alt.write_bytes(datos)
-        avisos.append(f"{ruta.name} ya existía y es distinto: lo nuevo está en {alt.name}; compáralos y decide")
+    destino, nuevo = guardar_version(ruta, ruta.with_name(alternativa), contenido.encode("utf-8"))
+    if not nuevo:
+        if destino != ruta:
+            avisos.append(f"{destino.name} ya contiene exactamente lo mismo; no se crea otra copia")
+        return "igual"
+    if destino != ruta:
+        avisos.append(f"{ruta.name} ya existía y es distinto: lo nuevo está en {destino.name}; compáralos y decide")
         return "al lado"
-    ruta.write_bytes(datos)
     return "escrito"
 
 
