@@ -1,0 +1,3 @@
+# <login> <id numérico>   · humanos que pueden publicar sin firma (abriendo ellos la entrega o poniendo `al-buzon`).
+# El id es inmutable (un login renombrado puede reclamarlo otra persona). Consultable en https://api.github.com/users/<login>
+DrkStrm4105 195990379

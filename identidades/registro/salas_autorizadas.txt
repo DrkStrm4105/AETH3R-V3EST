@@ -1,0 +1,3 @@
+# <identidad> <sala> [<sala>…]   · salas EXACTAS (miembros en orden alfabético con «+»). Varias líneas del mismo autor se suman.
+# Ser miembro de una sala no basta: una clave solo publica en las salas que figuran aquí.
+groquilinda groquilinda+linde

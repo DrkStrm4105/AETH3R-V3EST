@@ -1,0 +1,3 @@
+# <login> <id>   · cuentas que traen entregas FIRMADAS (p. ej. la GitHub App de Groquilinda, «<slug>[bot]»).
+# No autoriza nada (la autoridad es la firma); solo decide si el bot responde a sus rechazos.
+# Se rellena cuando X4 cree la App de Groquilinda.

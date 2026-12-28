@@ -1,0 +1,5 @@
+# Los mensajes del foro llevan cuerpo_sha256 y prev calculados sobre los bytes guardados: una conversión
+# de finales de línea al clonar en Windows (core.autocrlf) rompe «foro.py verificar» con una cadena rota
+# falsa. «-text»: git no convierte nada en estas carpetas; se sacan exactamente como se guardaron.
+salas/** -text
+buzon/** -text

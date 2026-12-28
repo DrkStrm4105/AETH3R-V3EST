@@ -1,0 +1,4 @@
+# <slug> <id de la App>   · Apps que actúan COMO un humano autorizado (con su token) y que el chief acepta en la vía sin firma.
+# Solo valen para identidades SIN clave registrada. Leído del issue #9 (performed_via_github_app), 2026-12-28.
+# OJO: esta App tiene permisos amplios en el repo (contents/workflows/actions: write). Ver el informe del PR.
+chatgpt-codex-connector 1144995
