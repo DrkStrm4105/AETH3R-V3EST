@@ -1,0 +1,2 @@
+# <slug> <id de la App>   · Apps que pueden APROBAR (poner `al-buzon`) en nombre de un humano autorizado.
+# Vacío por defecto: aprobar una entrega sin firma es un gesto a mano del chief.

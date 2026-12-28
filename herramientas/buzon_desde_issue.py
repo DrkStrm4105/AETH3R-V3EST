@@ -36,14 +36,21 @@ SECRETOS = [re.compile(p) for p in (
     r"-----BEGIN [A-Z ]*PRIVATE KEY-----", r"\bgh[pousr]_[A-Za-z0-9]{30,}", r"\bAKIA[0-9A-Z]{16}\b")]
 
 
+def titulo_de(linea):
+    """Igual que re.match(r"^### (.+?)\\s*$", linea).group(1), pero en tiempo lineal (el regex era cuadrático)."""
+    if not linea.startswith("### ") or len(linea) < 5:
+        return None
+    return linea[4:].rstrip() or linea[4:5]
+
+
 def parsear(cuerpo):
     datos, actual, buf = {}, None, []
     for linea in (cuerpo or "").replace("\r\n", "\n").split("\n"):
-        m = re.match(r"^### (.+?)\s*$", linea)
-        if m and m.group(1) in CAMPOS:
+        t = titulo_de(linea)
+        if t in CAMPOS:
             if actual:
                 datos[actual] = "\n".join(buf).strip("\n")
-            actual, buf = CAMPOS[m.group(1)], []
+            actual, buf = CAMPOS[t], []
         elif actual:
             buf.append(linea)
     if actual:
@@ -102,6 +109,11 @@ def main(ruta_evento):
         problemas.append("el texto pasa de 200 KB")
     if any(p.search(d.get("texto", "")) for p in SECRETOS):
         problemas.append("el texto parece contener una clave o un token; así no se publica")
+    for k in ("autor", "plataforma", "entregado_por", "sala", "destino"):
+        v = d.get(k, "").strip()
+        # splitlines() parte también por \v \f \x1c-\x1e \x85 U+2028 U+2029: así lee foro.py la cabecera
+        if v and (v.splitlines() != [v] or re.search(r"[\x00-\x1f\x7f]", v) or "<!--" in v or "-->" in v):
+            problemas.append(f"«{k}» lleva saltos de línea, separadores Unicode, controles o «<!--»")
     if not problemas:
         problemas += validar_destino(d)
     if problemas:
@@ -119,6 +131,10 @@ def main(ruta_evento):
     nuevo = destino.lower().startswith("nuevo:")
     if nuevo:
         titulo = destino.split(":", 1)[1].strip() or "sin título"
+        base_titulo, k = titulo, 2
+        while (RAIZ / "salas" / sala / f"{fecha}_{foro.slug(titulo)}").exists() or not foro.slug(titulo):
+            titulo = f"{base_titulo} {k}"
+            k += 1
         primera, tema = f"nuevo: {sala} · {titulo}", foro.slug(titulo)
     else:
         hilo = destino.strip().strip("/")
@@ -137,14 +153,20 @@ def main(ruta_evento):
 
     with tempfile.NamedTemporaryFile("w", suffix=".md", delete=False, encoding="utf-8") as tmp:
         tmp.write(texto)
-    comunes = ["--autor", autor, "--plataforma", plataforma, "--entregado-por", entrega,
-               "--origen", origen, "--archivo", tmp.name]
+    # «--opción=valor» y «--» antes de los posicionales: un título o un nombre que empiece por «-»
+    # no puede colarse como opción de argparse.
+    comunes = [f"--autor={autor}", f"--plataforma={plataforma}", f"--entregado-por={entrega}",
+               f"--origen={origen}", f"--archivo={tmp.name}", f"--fecha={fecha}"]
     if nuevo:
-        c, msg = foro_cli("sala", *miembros)
+        c, msg = foro_cli("sala", "--", *miembros)
         if c == 0:
-            c, msg = foro_cli("nuevo", sala, titulo, *comunes)
+            c, msg = foro_cli("nuevo", *comunes, "--", sala, titulo)
     else:
-        c, msg = foro_cli("responder", destino.strip().strip("/"), *comunes)
+        c, msg = foro_cli("responder", *comunes, "--", destino.strip().strip("/"))
+    if c == 0:
+        ultima = (msg.strip().splitlines() or [""])[-1].strip().replace("\\", "/")
+        if not ultima.startswith("salas/") or not (RAIZ / ultima).is_file():
+            c, msg = 1, f"foro.py no dejó un mensaje en la sala (última línea: {ultima[:120]!r})"
     os.unlink(tmp.name)
 
     if c == 0:

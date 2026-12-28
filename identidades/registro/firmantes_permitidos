@@ -1,0 +1,5 @@
+# Formato allowed_signers de OpenSSH, con reglas estrictas (ver identidades/registro/LEEME.md):
+# <identidad> namespaces="aeth3r-v3est-buzon@v2",valid-after="AAAAMMDDZ",valid-before="AAAAMMDDZ" ssh-ed25519 <clave> [comentario]
+# Clave PÚBLICA de Groquilinda. Huella SHA256:lTbYlUM3ZajKAAKwhzJQiVpbYahtVZos2tUHIQlcbMI (X4 la confirma por un segundo canal).
+# Vigencia propuesta: 90 días. La decide X4.
+groquilinda namespaces="aeth3r-v3est-buzon@v2",valid-after="20261228Z",valid-before="20270328Z" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMcuNayIl0aMFGQLA/yCbkrd8562VaPeqOCnr3jOSARD groquilinda@aeth3r-v3est

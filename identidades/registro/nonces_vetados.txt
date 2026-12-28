@@ -1,0 +1,1 @@
+# <nonce> [motivo]   · entregas firmadas que el chief NO quiere ver publicadas aunque la firma sea válida.

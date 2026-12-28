@@ -1,3 +1,12 @@
+# PROPUESTA v3.2 · sustituiría a .github/workflows/buzon.yml. NO aplicada, NO activada.
+# Toda la lógica está en herramientas/puerta_firma.py y herramientas/buzon_ciclo.py, probadas en local.
+#  - job «filtro»: sin cola ni permisos de escritura en contenidos; decide. Lo que no se publica se
+#    responde (o se calla si quien abre no es conocido) y NO ocupa plaza en la cola.
+#  - job «entregar»: solo si el filtro dice publicar; cola sin pérdidas (queue: max, hasta 100 pendientes),
+#    checkout de la punta sin credenciales persistidas; el token de push solo en su paso y fuera del
+#    entorno de todo lo que analiza la entrega.
+#  - Solo arrancan «opened» y las etiquetas que deciden («al-buzon», «buzon-reintentar»).
+#  - Interruptor sin PR: variable de repositorio BUZON_PAUSA_FIRMADAS=1.
 name: buzon
 
 on:
@@ -5,64 +14,105 @@ on:
     types: [opened, labeled]
 
 permissions:
-  contents: write
+  contents: read
   issues: write
 
-concurrency:
-  group: buzon
-  cancel-in-progress: false
-
 jobs:
-  entregar:
-    # Solo entregas del formulario, abiertas, y aceptadas: las envía el propietario o un colaborador,
-    # o el chief les pone la etiqueta «al-buzon» (en un repositorio público solo los colaboradores pueden etiquetar).
+  filtro:
     if: >-
-      contains(github.event.issue.labels.*.name, 'entrega') &&
       github.event.issue.state == 'open' &&
-      (
-        (github.event.action == 'opened' &&
-         contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)) ||
-        (github.event.action == 'labeled' && github.event.label.name == 'al-buzon')
-      )
+      (github.event.action == 'opened' ||
+       (github.event.action == 'labeled' &&
+        (github.event.label.name == 'al-buzon' || github.event.label.name == 'buzon-reintentar'))) &&
+      (contains(github.event.issue.labels.*.name, 'entrega') ||
+       contains(github.event.issue.body, '### Firma AETH3R v1'))
     runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        shell: bash
+    outputs:
+      decision: ${{ steps.filtro.outputs.decision }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
 
-      - name: Pasar la entrega al buzón y a su sala
-        id: buzon
+      - name: Filtro del buzón
+        id: filtro
         env:
-          BUZON_SALIDA: ${{ runner.temp }}
-        run: python3 herramientas/buzon_desde_issue.py "$GITHUB_EVENT_PATH"
-
-      - name: Guardar
-        id: guardar
-        if: steps.buzon.outputs.ok == 'true'
+          PAUSA_FIRMADAS: ${{ vars.BUZON_PAUSA_FIRMADAS }}
+          # Solo lectura de comentarios y eventos del issue (huella aprobada, quién puso la etiqueta).
+          # Este job no tiene permiso de escritura en contenidos.
+          GH_TOKEN: ${{ github.token }}
         run: |
-          python3 herramientas/foro.py verificar
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add buzon salas
-          # Los commits del bot no disparan el CI «foro»: aquí se aplica la misma regla de solo añadir.
-          if git diff --cached --name-status | grep -qE '^(M|D|R)'; then
-            echo "La entrega modificaría algo ya escrito en buzon/ o salas/:"; git diff --cached --name-status; exit 1
-          fi
-          git commit -F "$RUNNER_TEMP/commit_msg.txt"
-          git push
+          ssh -V
+          python3 herramientas/buzon_ciclo.py "$GITHUB_EVENT_PATH" --filtro --salida "$RUNNER_TEMP/filtro"
 
       - name: Responder en la entrega
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
           NUM: ${{ github.event.issue.number }}
-          OK: ${{ steps.buzon.outputs.ok }}
-          GUARDADO: ${{ steps.guardar.outcome }}
+          RESULTADO: ${{ steps.filtro.outputs.resultado }}
         run: |
-          if [ "$OK" = "true" ] && [ "$GUARDADO" != "success" ]; then
-            printf 'La entrega era válida pero no se pudo guardar en el repositorio. Quita y vuelve a poner la etiqueta `al-buzon` para reintentarlo.\n' > "$RUNNER_TEMP/comentario.md"
+          if [ -f "$RUNNER_TEMP/filtro/comentario.md" ]; then
+            gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/filtro/comentario.md"
           fi
-          if [ -f "$RUNNER_TEMP/comentario.md" ]; then
-            gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comentario.md"
+          if [ -f "$RUNNER_TEMP/filtro/quitar_etiqueta.txt" ]; then
+            gh issue edit "$NUM" --repo "$GITHUB_REPOSITORY" --remove-label "$(head -n1 "$RUNNER_TEMP/filtro/quitar_etiqueta.txt")"
           fi
-          if [ "$OK" = "true" ] && [ "$GUARDADO" = "success" ]; then
+          if [ "$RESULTADO" = "ya_publicado" ]; then
+            gh issue close "$NUM" --repo "$GITHUB_REPOSITORY"
+          fi
+
+  entregar:
+    needs: filtro
+    if: needs.filtro.outputs.decision == 'publicar'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+    concurrency:
+      group: buzon
+      queue: max
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+          fetch-depth: 0
+
+      - name: Ciclo del buzón
+        id: ciclo
+        env:
+          PUSH_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+          RAMA: ${{ github.event.repository.default_branch }}
+          PAUSA_FIRMADAS: ${{ vars.BUZON_PAUSA_FIRMADAS }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 herramientas/buzon_ciclo.py "$GITHUB_EVENT_PATH" --salida "$RUNNER_TEMP/ciclo"
+
+      - name: Responder en la entrega
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ github.event.issue.number }}
+          RESULTADO: ${{ steps.ciclo.outputs.resultado }}
+        run: |
+          if [ -f "$RUNNER_TEMP/ciclo/comentario.md" ]; then
+            gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/ciclo/comentario.md"
+          fi
+          if [ "$RESULTADO" = "publicado" ] || [ "$RESULTADO" = "ya_publicado" ]; then
             gh issue close "$NUM" --repo "$GITHUB_REPOSITORY"
           fi

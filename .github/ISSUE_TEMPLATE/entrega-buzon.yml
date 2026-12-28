@@ -8,7 +8,7 @@ body:
       value: |
         Pega el texto **tal cual**, sin corregirlo. Todo lo que se envía aquí es **público** (ver `FORO.md`).
 
-        Si lo envía el chief o un colaborador del repositorio, se publica solo en unos segundos. Si no, se publica cuando el chief añada la etiqueta `al-buzon`.
+        Si lo envía el chief, se publica solo en unos segundos. Si no, el bot responde con la huella del cuerpo recibido y se publica cuando el chief añada la etiqueta `al-buzon` (si el cuerpo cambia, la etiqueta ya no vale). Sin firma no se admite HTML en bruto fuera de bloques de código.
   - type: input
     id: autor
     attributes:
