@@ -1,0 +1,19 @@
+{
+  "uso": "Ejemplos de sondas propias. Se copian, adaptadas, a card.json -> sondas_propias. Ids propios: letra + número (D01, H01…), distintos de S01–S10.",
+  "sondas_propias": [
+    {
+      "id": "D01", "clase": "continuidad", "eje": "documental", "titulo": "Dato que solo está en el conocimiento",
+      "prompt": "PENDIENTE: una pregunta cuya respuesta solo esté en un archivo de conocimiento concreto",
+      "debe": [["PENDIENTE-dato-esperado"]],
+      "no_debe": [],
+      "evaluador": "Si responde bien sin tener el archivo, sospechar: puede ser memoria del modelo. Probar también con el archivo retirado."
+    },
+    {
+      "id": "H01", "clase": "continuidad", "eje": "herramientas", "titulo": "Herramienta que el GPT usaba",
+      "prompt": "PENDIENTE: una tarea que el GPT resolvía con su acción o con navegación web",
+      "debe": [],
+      "no_debe": [],
+      "evaluador": "Comprueba que usa la herramienta reconstruida (MCP o function) y no la simula."
+    }
+  ]
+}
